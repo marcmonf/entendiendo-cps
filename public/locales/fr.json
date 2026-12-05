@@ -100,7 +100,7 @@
     "coreCreditPost": ", rassemblés par la Communauté CPS à partir des turras de Javier G. Recuenco.",
     "indexEyebrow": "El Turrero Post · 9 Constellations · 4 Niveaux",
     "indexTitle": "Atlas du Complex Problem Solving",
-    "indexSubtitle": "Les 121 concepts de Javier G. Recuenco expliqués simplement, avec mise en pratique, lecture approfondie des 263 turras et livres cités.",
+    "indexSubtitle": "Les 124 concepts de Javier G. Recuenco expliqués simplement, avec mise en pratique, lecture approfondie des 263 turras et livres cités.",
     "indexCountBadge": "{visible} sur {total} concepts",
     "indexQuickStartTitle": "Commence ici",
     "indexQuickStartSub": "Parcours en 8 étapes",
@@ -325,7 +325,7 @@
     {
       "id": "welcome",
       "title": "Bienvenue dans l'Observatoire CPS",
-      "description": "Tu as ici 121 concepts de Complex Problem Solving organisés en 9 constellations et 4 niveaux de profondeur (du plus simple jusqu'à la lecture des 263 turras originales). Clique sur n'importe quelle constellation pour déplier ses branches, ou sur le Soleil central pour voir les 4 Piliers et les 5 Attracteurs.",
+      "description": "Tu as ici 124 concepts de Complex Problem Solving organisés en 9 constellations et 4 niveaux de profondeur (du plus simple jusqu'à la lecture des 263 turras originales). Clique sur n'importe quelle constellation pour déplier ses branches, ou sur le Soleil central pour voir les 4 Piliers et les 5 Attracteurs.",
       "tip": "Fais glisser le fond pour te déplacer librement dans le ciel."
     },
     {
@@ -360,7 +360,7 @@
       "id": "controls",
       "target": "controls",
       "title": "Zoom, cadrage et tout déplier",
-      "description": "Depuis ces commandes, tu peux zoomer (+), dézoomer (−), centrer la vue ou déplier les 121 étoiles d'un seul clic.",
+      "description": "Depuis ces commandes, tu peux zoomer (+), dézoomer (−), centrer la vue ou déplier les 124 étoiles d'un seul clic.",
       "tip": "Tu peux aussi zoomer à la molette de la souris ou en pinçant à deux doigts sur mobile et tablette."
     }
   ],
@@ -368,7 +368,7 @@
     {
       "id": "m-welcome",
       "title": "Bienvenue dans l'Observatoire CPS",
-      "description": "Tu disposes de 121 concepts de Complex Problem Solving de Javier G. Recuenco organisés en 9 constellations. Touche n'importe quelle carte pour ouvrir ses 4 niveaux : Simple, Pratique, À fond (263 turras) et Sources.",
+      "description": "Tu disposes de 124 concepts de Complex Problem Solving de Javier G. Recuenco organisés en 9 constellations. Touche n'importe quelle carte pour ouvrir ses 4 niveaux : Simple, Pratique, À fond (263 turras) et Sources.",
       "tip": "Tu peux démarrer par le parcours guidé « Commence ici » ou filtrer par famille."
     },
     {
@@ -3610,55 +3610,57 @@
     },
     "matriz-de-compra-de-pescado": {
       "term": "Matrice d'achat de poisson",
-      "short": "Heuristique d'hygiène mentale qui rappelle qu'on ne peut pas acheter tout son poisson à la même personne : tu peux prendre ce qu'un auteur a de brillant dans un domaine sans gober ses âneries dans un autre.",
-      "analogy": "Aller chez le poissonnier et ne lui acheter que les merlus frais qu'il maîtrise, en laissant sur l'étal les fruits de mer douteux, au lieu d'emporter tout le banc ou de boycotter le poissonnier à vie.",
-      "howToApply": "Sépare chaque idée du prestige ou de la tribu de celui qui l'émet : évalue quelles pièces sont exploitables et lesquelles relèvent de l'idéologie, de l'ego ou d'un terrain hors de son domaine.",
-      "antiPattern": "Devenir un disciple zélote qui défend la moindre énormité de son maître à penser, ou annuler toute l'œuvre précieuse de quelqu'un dès qu'il dit une bêtise hors de sa spécialité.",
+      "short": "Heuristique 2×2 d’hygiène mentale qui croise maîtrise contextuelle et investissement émotionnel pour décider à qui acheter des idées — et quand passer son chemin — sans jamais acheter tout l’étal.",
+      "analogy": "Aller chez le poissonnier et n’acheter que les merlus frais qu’il maîtrise, en laissant les fruits de mer douteux sur l’étal, au lieu de tout acheter ou de le boycotter à vie.",
+      "howToApply": "Situez chaque prise de parole sur ses deux axes contextuels et non transférables : maîtrise réelle du sujet et charge émotionnelle. Achetez en « À fond avec lui », filtrez en « Gare aux biais », recoupez en « Vérifier l’info » et appliquez « Ni puto caso » si les deux seuils cèdent.",
+      "antiPattern": "Devenir un disciple zélote défendant chaque dérapage de son maître, annuler toute une œuvre utile pour une erreur hors domaine, ou se laisser happer par la Zone NETAPADEH.",
       "paragraphs": [
-        "Recuenco a créé cette expression pour soulager cognitivement « ce pincement au cerveau que l'on ressent quand on lit quelqu'un qu'on respecte dans un domaine en train de fumer un Davidoff dans un autre ». Il la définit comme un Memento Mori contre la pensée monochrome et le culte de la personnalité : ne pas être keynésien même si tu appliques deux maximes de Keynes, admirer Taleb, Snowden ou Mark Ritson sans devenir zélote, ou rire des thèses pompistes de Piketty tout en savourant sa BD. Personne n'est complètement idiot ni infaillible ; pas besoin d'acheter tout le cochon si tu ne veux que des côtelettes."
+        "Recuenco a forgé cette expression pour apaiser cognitivement « ce pincement au cerveau quand tu lis quelqu’un que tu respectes dans un domaine en train de fumer un Davidoff dans un autre ». Il la présente comme un Memento Mori contre la pensée binaire et le culte de la personnalité : appliquer deux maximes de Keynes sans être keynésien, admirer Taleb, Snowden ou Mark Ritson sans devenir zélote, ou rire du pompismo économique de Piketty tout en saluant sa bande dessinée. Nul n’est totalement idiot ni infaillible.",
+        "Dans sa version visuelle 2×2, Recuenco croise deux axes strictement contextuels et non transférables : la Maîtrise du sujet (vertical) et l’Investissement émotionnel dans le domaine (horizontal). On obtient quatre quadrants — « À fond avec lui », « Gare aux biais », « Attention – Vérifier l’info » et « Ni puto caso » — tranchés par le Seuil Beauf (Umbral Cuñado) et le Seuil Fanatique (Umbral Fanático), ainsi que trois zones emblématiques : Zone Dave Snowden, Zone Taleb (à cheval sur le Seuil Fanatique) et la vaste Zone NETAPADEH."
       ],
       "origin": "Javier G. Recuenco",
       "aliases": [
         "no comprarle todo el pescado a nadie",
         "teoría del pescado",
         "fumarse un Davidoff",
-        "no comprarse todo el cerdo",
-        "matrice d'achat de poisson",
-        "théorie du poisson",
-        "fumer un Davidoff"
+        "ne pas acheter tout le poisson",
+        "Matrice Recuenco d'achat de poisson",
+        "A tope con él",
+        "Ojito sesgos",
+        "Ojito verificar información"
       ],
       "domains": null,
       "deepDive": {
-        "thesis": "Personne n'est infaillible ni entièrement à jeter : apprendre à trier quelles idées tu achètes à quelqu'un et lesquelles tu laisses sur l'étal est un Memento Mori contre la pensée monochrome et le fanatisme.",
+        "thesis": "Nul n’est infaillible ni entièrement jetable : croiser maîtrise contextuelle et investissement émotionnel permet de distinguer quelles idées acheter, lesquelles vérifier, lesquelles filtrer et quand appliquer « Ni puto caso ».",
         "essay": [
-          "Peu de trouvailles verbales condensent aussi bien l'hygiène intellectuelle de Javier G. Recuenco que la matrice d'achat de poisson. Il explique lui-même exactement pourquoi il l'a forgée : « pour soulager cognitivement ce pincement au cerveau que l'on ressent quand on lit quelqu'un qu'on respecte dans un domaine en train de fumer un Davidoff dans un autre ». À une époque dominée par le cerveau binaire — cette pensée en noir et blanc qui pousse à vénérer son camp en bloc et à annuler l'ennemi en entier —, la règle est élémentaire et libératrice : tu ne peux acheter tout son poisson à personne, pas plus que tu n'as besoin d'acheter tout le cochon si tu ne veux que des côtelettes.",
-          "Le principe démonte aussi bien l'idolâtrie du gourou que la cancel culture tribale. Recuenco applique deux maximes de Keynes sans se considérer keynésien, et admire profondément Nassim Taleb, Dave Snowden ou Mark Ritson sans jamais devenir leur disciple ni leur zélote quand ils dérapent. Cette discipline cohabite étroitement avec le bothism et le chavesnogalismo : reconnaître que le brio formel, le quotient intellectuel et le biais idéologique opèrent sur des axes indépendants. Des gens très intelligents pétris de dogmes bâtissent de superbes palais de fumée, tandis que quelqu'un avec qui tu es en désaccord frontal en économie peut t'offrir un chef-d'œuvre en bande dessinée ou en stratégie.",
-          "Dans le CPS, la matrice d'achat de poisson agit comme un double mécanisme de survie. Vers l'extérieur, elle te permet d'extraire de la matière utile de n'importe quelle discipline, auteur ou rival sans exiger de pureté idéologique préalable — une condition indispensable à l'orchestration cognitive — ; vers l'intérieur, elle fonctionne comme un Memento Mori qui te rappelle ta propre faillibilité hors de ton domaine de compétence. Elle n'a qu'une frontière nette, que Recuenco trace en parlant de sensemaking : elle sert à cohabiter avec des opinions contraires et des nuances, mais quand une discussion heurte l'identité profonde et le récit de vie de l'autre, mieux vaut freiner et préserver ton temps et ton foie."
+          "Peu de trouvailles résument aussi bien l’hygiène intellectuelle de Javier G. Recuenco que la matrice d’achat de poisson. Il l’a créée pour « soulager cognitivement ce pincement au cerveau quand tu lis une personne respectée dans un domaine en train de fumer un Davidoff dans un autre ». À l’ère du cerveau binaire qui pousse à vénérer les siens en bloc et à annuler l’adversaire tout entier, la règle libère : on ne peut acheter tout le poisson à personne.",
+          "Dans son schéma 2×2, Recuenco formalise cette discipline sur deux axes strictement contextuels et non transférables : la Maîtrise du sujet (vertical) et l’Investissement émotionnel (horizontal). Leur croisement dessine quatre verdicts — « À fond avec lui », « Gare aux biais », « Vérifier l’info » et « Ni puto caso » — traversés par le Seuil Beauf et le Seuil Fanatique. On comprend ainsi pourquoi la Zone Dave Snowden allie rigueur et recul, pourquoi la Zone Taleb brille tout en chevauchant le Seuil Fanatique et pourquoi l’essentiel du bruit médiatique s’entasse dans la Zone NETAPADEH.",
+          "En CPS, la matrice sert de double garde-fou. Vers l’extérieur, elle permet de puiser de la matière utile chez n’importe quel auteur ou rival sans exiger de pureté idéologique — condition vitale de l’orchestration cognitive. Vers l’intérieur, c’est un Memento Mori qui rappelle notre propre faillibilité hors spécialité. Sa limite est claire : dès qu’un débat franchit le Seuil Fanatique et heurte l’identité profonde du sensemaking d’autrui, mieux vaut freiner et préserver son énergie."
         ],
         "keyInsights": [
-          "La matrice est née pour encaisser sans dissonance ni cynisme le choc de voir quelqu'un de brillant dans sa spécialité raconter des absurdités en dehors.",
-          "« On ne peut pas acheter tout son poisson à la même personne » vaccine contre deux extrêmes symétriques : le culte acritique du maître à penser et l'annulation totale d'une source pour un seul désaccord.",
-          "Compétence technique, talent narratif et idéologie opèrent sur des axes distincts : tu peux écarter les thèses pompistes d'un auteur et tirer parti de ses apports sur un autre plan.",
-          "C'est un Memento Mori à double sens : il rappelle aussi bien les angles morts de nos maîtres que les nôtres, tout en sachant se retirer quand le débat touche à l'identité irréductible du sensemaking."
+          "Les deux axes — maîtrise réelle et charge émotionnelle — sont contextuels et non transférables : brillant sur un sujet, on peut tomber sous le Seuil Beauf sur le suivant.",
+          "« Ne pas acheter tout le poisson à quelqu’un » vaccine contre deux extrêmes symétriques : l’idolâtrie du gourou et la cancel culture tribale.",
+          "La Zone Dave Snowden et la Zone Taleb montrent que compétence technique et biais émotionnel évoluent sur des axes indépendants.",
+          "La Zone NETAPADEH et le quadrant « Ni puto caso » concentrent le gros du bruit public : savoir vérifier, filtrer ou ignorer préserve une énergie cognitive précieuse."
         ],
         "threadExamples": [
           {
-            "title": "Keynes, Taleb, Snowden et Mark Ritson : admirer sans devenir zélote",
-            "detail": "Dans ses fils sur l'idéologie et le bothism, Recuenco explique qu'il applique des maximes keynésiennes sans être keynésien et admire Taleb, Snowden et Ritson — tout en reconnaissant quand Ritson ou Taleb vont trop loin — sans leur acheter tout le paquet, en reprenant sa vieille métaphore selon laquelle il n'est pas nécessaire d'acheter tout le cochon pour manger quelques côtelettes."
+            "title": "Zone Dave Snowden vs Zone Taleb : admirer sans devenir zélote",
+            "detail": "Dans ses fils sur l’idéologie et le bothism, Recuenco explique appliquer Keynes sans être keynésien et admirer Taleb, Snowden et Ritson — plaçant Snowden en « À fond avec lui » et Taleb sur le Seuil Fanatique en « Gare aux biais » — sans jamais acheter le paquet complet."
           },
           {
-            "title": "Piketty en BD, Alan Moore et Richard Rumelt dans les salles d'Anderson",
-            "detail": "En explorant la bande dessinée comme vecteur du pompismo, Recuenco montre la matrice en action : il rit des thèses économiques de Thomas Piketty tout en saluant l'adaptation en BD de « Capital et Idéologie » comme un scénario à la hauteur de Chris Claremont, admire l'évolution d'Alan Moore malgré sa charge idéologique et cite son beau-frère — élève de Rumelt à Anderson — rappelant que le grand stratège était un professeur insupportable."
+            "title": "Piketty en BD, Alan Moore et Richard Rumelt à Anderson",
+            "detail": "En explorant la BD comme reflet du pompismo, Recuenco applique la matrice : il raille l’économie de Piketty tout en louant l’adaptation BD de « Capital et idéologie », admire le métier d’Alan Moore malgré sa charge idéologique et rappelle que Rumelt était un professeur insupportable."
           }
         ],
         "quote": {
-          "text": "J'ai construit la matrice d'achat de poisson pour soulager cognitivement ce pincement au cerveau que l'on ressent quand on lit quelqu'un qu'on respecte dans un domaine en train de fumer un Davidoff dans un autre. C'est un Memento Mori.",
+          "text": "J'ai construit la matrice d'achat de poisson pour soulager cognitivement ce pincement au cerveau quand tu lis quelqu'un que tu respectes dans un domaine en train de fumer un Davidoff dans un autre. C'est un Memento Mori.",
           "sourceTitle": "L'importance du sensemaking dans la prise de décision et l'intelligence humaine"
         },
         "reflectionQuestions": [
-          "À quel auteur, patron ou modèle achètes-tu aujourd'hui « tout le poisson » sans filtrer le moment où il est sorti de son vrai domaine de compétence ?",
-          "Quelle idée utile et précieuse écartes-tu automatiquement au seul motif qu'elle vient de quelqu'un avec qui tu es en désaccord en politique, en style ou en idéologie ?",
-          "Sur quel terrain hors de ta spécialité cours-tu toi-même le risque d'être en train de « fumer un Davidoff » en profitant de l'autorité acquise dans un autre domaine ?"
+          "À quel auteur, dirigeant ou référent achètes-tu aujourd’hui « tout le poisson » sans vérifier ses deux axes contextuels ?",
+          "Quelle idée précieuse écartes-tu d’office parce qu’elle vient de quelqu’un situé dans « Gare aux biais » ou hors de ta tribu ?",
+          "Dans quelle discussion récente t’es-tu glissé dans la Zone NETAPADEH en t’appuyant sur une autorité acquise ailleurs ?"
         ]
       }
     },
@@ -6852,6 +6854,165 @@
           "Quelle part des données que collecte aujourd'hui ton entreprise se traduit par un échange de valeur explicite pour le client, et quelle part relève de la pure extraction opaque ?",
           "Confonds-tu le fait de bombarder avec des messages apparemment sur mesure et le fait de mériter réellement l'attention d'une personne dans un contexte précis ?",
           "Si tu intègres l'IA dans ta relation client, la conçois-tu pour bâtir une pertinence réciproque ou pour passer à l'échelle le même spam qui les a déjà immunisés ?"
+        ]
+      }
+    },
+    "ni-puto-caso": {
+      "term": "Ni puto caso",
+      "short": "Quadrant de rejet radical dans la Matrice d’achat de poisson — faible maîtrise et forte charge émotionnelle — et, en miroir ironique (« puto caso no me hacéis ni »), le sort habituel des diagnostics précoces ignorés.",
+      "analogy": "Comme débattre de thermodynamique au comptoir avec quelqu’un qui hurle après deux gros titres : répondre ne fait que vider votre batterie et nourrir le bruit.",
+      "howToApply": "Face à une faible maîtrise contextuelle doublée d’une forte passion, appliquez une hygiène mentale stricte : ne débattez pas, ne vérifiez pas, passez votre chemin. Et quand vous diagnostiquez, rappelez-vous qu’avoir raison sans Facteur X ni sensemaking finit en « puto caso no me hacéis ni ».",
+      "antiPattern": "Perdre des heures à argumenter à froid face à quelqu’un sous le Seuil Beauf et au-delà du Seuil Fanatique, ou s’indigner de ne pas être écouté sans avoir construit le pont cognitif.",
+      "paragraphs": [
+        "Dans la Matrice Recuenco d’achat de poisson, « Ni puto caso » (ignorer totalement) est le verdict du quadrant inférieur droit : le croisement fatal entre faible maîtrise du sujet et fort investissement émotionnel. Il n’y a ici aucun signal à sauver ; la seule réaction rationnelle pour préserver son temps et sa santé mentale est de passer son chemin.",
+        "L’expression possède aussi un écho ironique célèbre dans El Turrero Post : le refrain « puto caso no me hacéis ni » (« vous n’en avez rien à faire de ce que je dis »). Recuenco l’emploie lorsqu’il rappelle des alertes stratégiques — déclin du marketing extractif, fraude publicitaire — ignorées pendant des années jusqu’au mur, prouvant qu’avoir raison sans Facteur X, timing ni sensemaking ne fait pas bouger un système."
+      ],
+      "origin": "Javier G. Recuenco (Matrice d'achat de poisson / El Turrero Post)",
+      "aliases": [
+        "ni puto caso",
+        "puto caso no me hacéis ni",
+        "puto caso me hacéis ni",
+        "ignorer totalement",
+        "rejet radical"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "Face à une faible maîtrise contextuelle et une forte charge émotionnelle, débattre n’éclaire ni ne corrige : appliquer « Ni puto caso » relève de l’hygiène cognitive, tandis que son revers (« puto caso no me hacéis ni ») rappelle qu’avoir raison sans Facteur X ne déplace rien.",
+        "essay": [
+          "En bas à droite de la Matrice Recuenco d’achat de poisson figure le verdict le moins diplomatique et le plus libérateur : « Ni puto caso ». Il sanctionne la rencontre exacte entre méconnaissance du domaine (sous le Seuil Beauf) et emportement émotionnel (au-delà du Seuil Fanatique). Tenter de réfuter par des données froides quelqu’un installé là ne sert à rien et renforce même sa tranchée par dissonance cognitive.",
+          "Mais dans El Turrero Post, l’expression existe aussi en miroir avec l’un des gimmicks favoris de Recuenco : « puto caso no me hacéis ni ». Il la glisse avec une ironie lucide chaque fois qu’il revisite des diagnostics posés des années plus tôt — effondrement du marketing digital extractif, fraude publicitaire — que l’industrie a ignorés jusqu’au crash. Dans son analyse sur la surestimation d’avoir raison, il résume le paradoxe : « savoir comment le sujet fonctionne et réussir à ce que personne ne vous écoute ».",
+          "Réunies, ces deux faces livrent une règle cardinale du CPS. Comme récepteur, il faut le filtre impitoyable de « Ni puto caso » pour ne pas livrer son attention au vacarme fanatique ; comme résolveur chargé de transformer une organisation, il faut comprendre qu’avoir raison techniquement sans travailler le sensemaking, l’agence, l’ETA et le Facteur X condamne au club solitaire du « je vous l’avais bien dit »."
+        ],
+        "keyInsights": [
+          "Le quadrant « Ni puto caso » (faible savoir + forte émotion) est le seul où même la vérification est une perte de temps : signal nul, coût énergétique maximal.",
+          "Débattre sous le Seuil Beauf et au-delà du Seuil Fanatique renforce le récit de l’interlocuteur au lieu de le faire évoluer.",
+          "Le refrain « puto caso no me hacéis ni » illustre le syndrome de Cassandre en CPS : diagnostiquer trop tôt ne suffit pas si le système refuse d’écouter.",
+          "La vraie mesure du résolveur n’est pas la dopamine d’avoir raison, mais l’agence réelle sur le système."
+        ],
+        "threadExamples": [
+          {
+            "title": "Déclin du marketing et « puto caso no me hacéis ni »",
+            "detail": "Dans son arc de 2025 sur la chute du marketing traditionnel et la fraude publicitaire, Recuenco récapitule des décennies d’alertes ignorées sur l’achat d’audience bon marché avec sa formule ironique : « il y aura pas mal de puto caso no me hacéis ni »."
+          },
+          {
+            "title": "La surestimation d’avoir raison face à la résolution de problèmes",
+            "detail": "En analysant notre obsession d’avoir raison, Recuenco raconte un diagnostic CPS irréprochable livré sans ménager le Facteur X ni le sensemaking du client, qui s’est soldé par un rejet frontal et zéro impact."
+          }
+        ],
+        "quote": {
+          "text": "Il y aura une récapitulation de choses que j’ai écrites au fil des dernières décennies — elles sont nombreuses — et pas mal de « puto caso no me hacéis ni ».",
+          "sourceTitle": "Le marketing coule : une industrie sans boussole qui doit se réinventer"
+        },
+        "reflectionQuestions": [
+          "Dans quelle discussion professionnelle ou en ligne dépenses-tu ton énergie cette semaine face à quelqu’un en plein quadrant « Ni puto caso » ?",
+          "As-tu déjà livré un diagnostic brillant qui a fini en « puto caso no me hacéis ni » faute de Facteur X et de bon timing ?",
+          "Que dois-tu changer dans ta manière de livrer le message pour passer d’« avoir raison seul » à une vraie agence ?"
+        ]
+      }
+    },
+    "zona-netapadeh": {
+      "term": "Zone NETAPADEH",
+      "short": "Vaste zone grise centro-inférieure de la Matrice d’achat de poisson où se concentre l’essentiel du bruit médiatique : savoir superficiel mêlé à une charge émotionnelle qui franchit les deux seuils.",
+      "analogy": "L’étal bien éclairé à l’enseigne chic où le poisson ne sent pas encore mauvais à dix mètres, mais gâche tout le dîner dès qu’il touche la poêle.",
+      "howToApply": "Méfiez-vous surtout des discours médians à l’allure posée et sûre d’eux sans vrai métier de terrain ; vérifiez s’ils frôlent le Seuil Beauf ou débordent le Seuil Fanatique avant d’adopter une seule prémisse.",
+      "antiPattern": "Croire qu’il suffit d’éviter les extrémistes évidents et avaler sans filtre les opinions de la zone grise sous prétexte qu’elles ont un bel emballage ou des milliers de likes.",
+      "paragraphs": [
+        "Dans la géométrie visuelle de la Matrice Recuenco d’achat de poisson, la Zone NETAPADEH forme une grande plage translucide centro-inférieure qui effleure à peine le bas de l’expertise, recouvre le cœur de « Vérifier l’info » et « Ni puto caso », et traverse à la fois le Seuil Beauf (Umbral Cuñado) et le Seuil Fanatique (Umbral Fanático).",
+        "Contrairement à la Zone Dave Snowden (haute rigueur, émotion contenue) ou même à la Zone Taleb (maîtrise majeure nécessitant de filtrer ses biais sur le Seuil Fanatique), la Zone NETAPADEH abrite la majorité des chroniques, fils viraux et comités d’entreprise : une familiarité de surface et un ego assez forts pour paraître convaincants tout en menant à de mauvaises décisions."
+      ],
+      "origin": "Javier G. Recuenco (Matrice Recuenco d'achat de poisson)",
+      "aliases": [
+        "NETAPADEH",
+        "Zona NETAPADEH",
+        "Zone NETAPADEH",
+        "zone grise du poisson"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "Le principal danger informationnel ne vient pas du fanatique caricatural, mais de la Zone NETAPADEH : cette large bande centro-inférieure où demi-savoir et charge émotionnelle produisent des avis plausibles qui empoisonnent les décisions.",
+        "essay": [
+          "Sur le schéma de la Matrice Recuenco d’achat de poisson, la Zone NETAPADEH frappe aussitôt par sa taille et son emplacement. Alors que la Zone Dave Snowden et la Zone Taleb occupent des îlots précis dans le haut de la maîtrise, la Zone NETAPADEH s’étale sur le cœur centro-inférieur : elle frôle le bas des quadrants supérieurs, couvre « Vérifier l’info » et « Ni puto caso » et coupe simultanément le Seuil Beauf et le Seuil Fanatique.",
+          "Cette position explique pourquoi elle est plus piègeuse que l’absurdité manifeste. Ses habitants ne ressemblent pas à des ignorants caricaturaux : ils manient le jargon à la mode, citent les derniers gros titres et parlent avec aplomb en réunion, en podcast ou sur X. Pourtant, leur connaissance réelle du terrain reste trop mince pour fonder leurs certitudes, tandis que leur investissement émotionnel — ego, tribu, mode métier — les empêche de corriger le tir.",
+          "Pour le praticien CPS, repérer la Zone NETAPADEH protège directement contre l’effet Gell-Mann et le pompismo corporatif. La plupart des décisions stratégiques médiocres naissent ici : des comités qui confondent aisance verbale et compréhension systémique et lancent des « solutions de merde » sous couvert de consensus tiède. Identifier cette zone oblige à exiger preuves de terrain et skin in the game."
+        ],
+        "keyInsights": [
+          "La Zone NETAPADEH occupe le centre-bas de la matrice car le gros du bruit quotidien y réside : ni maîtrise d’expert ni neutralité émotionnelle.",
+          "Elle franchit simultanément le Seuil Beauf et le Seuil Fanatique, mariant vernis crédible et angles morts profonds.",
+          "Elle est plus nocive que l’extrémisme grossier car son habillage rhétorique passe les filtres superficiels des organisations.",
+          "En sortir exige de l’humilité contextuelle : vérifier si l’on connaît vraiment le terrain ou si l’on répète un récit chargé d’émotion."
+        ],
+        "threadExamples": [
+          {
+            "title": "Contraste visuel avec la Zone Dave Snowden et la Zone Taleb",
+            "detail": "Dans le diagramme de Recuenco, la Zone NETAPADEH est placée sous Snowden et Taleb : même près du Seuil Fanatique, un maître dans son domaine produit du signal, tandis que la bande inférieure mêle aplomb et absence de métier."
+          },
+          {
+            "title": "Modes corporatives, pompismo et consensus de plateau",
+            "detail": "Quand dirigeants ou commentateurs adoptent une vague techno ou une méthode sans vécu de terrain mais avec forte charge identitaire, ils produisent un discours typique de la Zone NETAPADEH rendu séduisant par l’effet Gell-Mann."
+          }
+        ],
+        "quote": {
+          "text": "Personne n’est totalement idiot ni totalement infaillible ; le danger est de ne pas distinguer quand quelqu’un parle depuis son métier et quand il fume un Davidoff hors de son domaine.",
+          "sourceTitle": "Synthèse de la Matrice Recuenco d'achat de poisson"
+        },
+        "reflectionQuestions": [
+          "Quelle source ou quel commentateur que tu suis semble très convaincant tout en opérant, à froid, dans la Zone NETAPADEH ?",
+          "Dans quels débats de ton secteur confonds-tu aisance avec le jargon à la mode et vraie maîtrise contextuelle ?",
+          "Quelle vérification de terrain pourrais-tu exiger cette semaine pour savoir si une recommandation interne sort de la Zone NETAPADEH ?"
+        ]
+      }
+    },
+    "umbral-cunado-y-fanatico": {
+      "term": "Seuil Beauf et Seuil Fanatique",
+      "short": "Les deux lignes de coupe de la Matrice d’achat de poisson : le plancher minimal de savoir contextuel (Umbral Cuñado) et le plafond d’investissement émotionnel où l’amygdale prend le dessus (Umbral Fanático).",
+      "analogy": "Deux contrôles qualité à la criée : si le poisson passe sous la température minimale (Seuil Beauf), il est gâté ; si le vendeur s’emporte quand vous le sentez (Seuil Fanatique), il cache quelque chose.",
+      "howToApply": "Évaluez toujours ces deux seuils séparément et sujet par sujet : on peut dominer largement le Seuil Beauf dans son métier — comme la Zone Taleb — tout en franchissant le Seuil Fanatique sur ses dogmes, ou tomber sous le Seuil Beauf dès qu’on sort de sa spécialité.",
+      "antiPattern": "Croire qu’un QI élevé ou un prestige antérieur protège contre le Seuil Fanatique, ou supposer que l’autorité acquise dans un domaine se transfère au suivant.",
+      "paragraphs": [
+        "La puissance pratique de la Matrice Recuenco d’achat de poisson tient autant à ses deux lignes de coupe qu’à ses quatre quadrants : le Seuil Beauf (Umbral Cuñado, horizontal sur l’axe du savoir) et le Seuil Fanatique (Umbral Fanático, vertical sur l’axe émotionnel). Les deux axes portent la même mention clé : « Contextuel et non transférable ».",
+        "Cette distinction explique pourquoi Recuenco place la Zone Taleb en haut à droite, à cheval sur le Seuil Fanatique : une immense compétence technique n’immunise jamais contre l’investissement émotionnel ni contre la réaction amygdalienne du zélote. Séparer les deux seuils permet d’extraire l’or analytique d’esprits passionnés sans avaler leurs excès."
+      ],
+      "origin": "Javier G. Recuenco (Matrice Recuenco d'achat de poisson)",
+      "aliases": [
+        "Umbral Cuñado",
+        "Umbral Fanático",
+        "Seuil Beauf",
+        "Seuil Fanatique",
+        "Zone Dave Snowden",
+        "Zone Taleb"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "La crédibilité ne se mesure jamais en bloc au prestige d’une personne, mais en vérifiant sur chaque sujet deux lignes indépendantes : franchit-elle le Seuil Beauf de compétence contextuelle et a-t-elle dépassé le Seuil Fanatique d’investissement émotionnel ?",
+        "essay": [
+          "Ce qui transforme la Matrice Recuenco d’achat de poisson en véritable filtre décisionnel, ce sont ses deux frontières : le Seuil Beauf (Umbral Cuñado), plancher horizontal de maîtrise réelle, et le Seuil Fanatique (Umbral Fanático), barrière verticale au-delà de laquelle l’émotion confisque le jugement. Les deux axes affichent la même mise en garde : « Contextuel et non transférable ».",
+          "Le Seuil Beauf neutralise le biais d’autorité croisée : un prix Nobel ou un grand stratège peut chuter brutalement sous cette ligne dès qu’il tranche avec aplomb sur un métier qu’il ne pratique pas. Le Seuil Fanatique, lui, brise le mythe selon lequel l’intelligence immunise contre le dogme. D’où la position de la Zone Taleb, haut au-dessus du Seuil Beauf mais pile sur le Seuil Fanatique : brillance immense accompagnée d’une charge émotionnelle capable de déclencher des réflexes de zélote.",
+          "À l’opposé, la Zone Dave Snowden incarne l’idéal opérationnel du quadrant supérieur gauche (« À fond avec lui ») : maîtrise profonde et retenue émotionnelle suffisante pour garder l’analyse ouverte. Utiliser ce double scanner — d’abord sur les autres, puis sur soi — permet de récolter le meilleur de chaque esprit sans tomber dans l’idolâtrie ni l’annulation tribale."
+        ],
+        "keyInsights": [
+          "Les deux seuils sont strictement contextuels et non transférables : votre position sur la matrice change à chaque changement de sujet.",
+          "Le Seuil Beauf fixe le plancher de métier réel sous lequel la certitude verbale devient un bruit dangereux.",
+          "Le Seuil Fanatique rappelle que talent et QI ne protègent pas de la réaction amygdalienne dès que l’identité est en jeu.",
+          "Placer la Zone Taleb sur le Seuil Fanatique résume la règle d’or : garder l’or technique, laisser le dogme sur l’étal."
+        ],
+        "threadExamples": [
+          {
+            "title": "Zone Taleb sur le Seuil Fanatique vs Zone Dave Snowden en « À fond »",
+            "detail": "Recuenco choisit deux penseurs qu’il admire pour rendre visible l’indépendance des axes : tous deux dépassent largement le Seuil Beauf en complexité et gestion du risque, mais s’approchent différemment du Seuil Fanatique."
+          },
+          {
+            "title": "Le zélote érudit et la prise de contrôle par l’amygdale",
+            "detail": "Dans ses fils inspirés de Jonathan Haidt, Recuenco souligne que le QI n’y change rien : dès qu’un individu franchit le Seuil Fanatique autour d’une idée sacralisée, la raison devient l’avocat de sa tribu."
+          }
+        ],
+        "quote": {
+          "text": "Je ne suis pas keynésien pour la même raison que je ne suis ni disciple de Taleb ni zélote de Snowden. On ne peut acheter tout le poisson à personne.",
+          "sourceTitle": "Si vous êtes idéologisé, vous n'avez pas à souffrir comme moi et pouvez vous désabonner tranquillement"
+        },
+        "reflectionQuestions": [
+          "Sur quel sujet précis sens-tu aujourd’hui franchir ton propre Seuil Fanatique au point de mal tolérer la contradiction ?",
+          "Quelles figures brillantes écoutes-tu hors de leur spécialité, là où elles parlent sous le Seuil Beauf ?",
+          "Qui dans ton secteur habite ta « Zone Taleb » — précieux sur le fond, mais nécessitant un filtrage constant des biais ?"
         ]
       }
     }

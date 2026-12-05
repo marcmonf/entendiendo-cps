@@ -1,5 +1,5 @@
 // Generado a partir del archivo público de El Turrero Post (https://turrero.vercel.app/)
-// Contiene 121 conceptos organizados en 9 constelaciones + 5 rutas guiadas (V2: barrido completo de 263 turras).
+// Contiene 124 conceptos organizados en 9 constelaciones + 5 rutas guiadas (V2: barrido completo de 263 turras + Matriz de Compra de Pescado ampliada).
 
 export interface ConceptSource {
   threadId: string;
@@ -3672,8 +3672,11 @@ export const CONCEPTS: Concept[] = [
       "efecto-gell-mann",
       "elefante-negro",
       "factor-x",
+      "matriz-de-compra-de-pescado",
       "recoger-cable",
-      "transicion-obligada"
+      "transicion-obligada",
+      "umbral-cunado-y-fanatico",
+      "zona-netapadeh"
     ],
     "sources": [
       {
@@ -3776,27 +3779,36 @@ export const CONCEPTS: Concept[] = [
     "term": "Matriz de compra de pescado",
     "familyId": "mente",
     "tier": "core",
-    "short": "Heurístico de higiene mental que recuerda que no puedes comprarle todo el pescado a nadie: puedes aprovechar lo brillante de un autor en un ámbito sin tragarte sus disparates en otro.",
+    "short": "Heurístico 2×2 de higiene mental que cruza conocimiento contextual con inversión emocional para decidir a quién comprarle ideas —y cuándo pasar de largo— sin tragarle todo el pescado a nadie.",
     "analogy": "Ir a la pescadería y comprarle solo las merluzas frescas que domina, dejando en el mostrador el marisco dudoso, en lugar de llevarte el puesto entero o vetar al pescadero para siempre.",
-    "howToApply": "Separa cada idea del prestigio o la tribu de quien la emite: evalúa qué piezas son aprovechables y cuáles son ideología, ego o terreno ajeno a su dominio.",
-    "antiPattern": "Convertirte en discípulo zelote que defiende cada barbaridad de su referente, o cancelar toda la obra valiosa de alguien en cuanto dice una tontería fuera de su especialidad.",
+    "howToApply": "Sitúa cada intervención en sus dos ejes contextuales y no trasladables: cuánto sabe realmente de ese tema concreto y cuánta carga emocional arrastra. Compra en «A tope con él», filtra en «Ojito – Sesgos», contrasta en «Ojito – Verificar» y aplica «Ni puto caso» si cruza ambos umbrales.",
+    "antiPattern": "Convertirte en discípulo zelote que defiende cada barbaridad de su referente, cancelar toda la obra valiosa de alguien por un derrape fuera de su especialidad, o dejarte arrastrar por el ruido de la Zona NETAPADEH.",
     "paragraphs": [
-      "Recuenco creó esta expresión para aliviar cognitivamente «esa punzada que nos da el cerebro cuando lees algo de una persona que respetas en un ámbito fumándose un Davidoff en otro». La define como un Memento Mori contra el pensamiento monocromo y el culto a la personalidad: no ser keynesiano aunque apliques dos máximas de Keynes, admirar a Taleb, Snowden o Mark Ritson sin volverse zelote, o reírse de las tesis pompistas de Piketty mientras disfrutas su cómic. Nadie es completamente idiota ni infalible; no hace falta comprarse todo el cerdo si solo quieres chuletas."
+      "Recuenco creó esta expresión para aliviar cognitivamente «esa punzada que nos da el cerebro cuando lees algo de una persona que respetas en un ámbito fumándose un Davidoff en otro». La define como un Memento Mori contra el pensamiento monocromo y el culto a la personalidad: no ser keynesiano aunque apliques dos máximas de Keynes, admirar a Taleb, Snowden o Mark Ritson sin volverse zelote, o reírse de las tesis pompistas de Piketty mientras disfrutas su cómic. Nadie es completamente idiota ni infalible; no hace falta comprarse todo el cerdo si solo quieres chuletas.",
+      "En su formulación visual 2×2, Recuenco cruza dos ejes estrictamente contextuales y no trasladables: Conocimiento de lo que habla (eje vertical) e Inversión Emocional en el área de conocimiento (eje horizontal). Eso dibuja cuatro cuadrantes —«A tope con él», «Ojito – Sesgos», «Ojito – Verificar información» y «Ni puto caso»—, cortados por el Umbral Cuñado y el Umbral Fanático, y tres regiones emblemáticas: la Zona Dave Snowden, la Zona Taleb (cabalgando el Umbral Fanático) y la gran Zona NETAPADEH donde se concentra el ruido opinador."
     ],
     "origin": "Javier G. Recuenco",
     "aliases": [
       "no comprarle todo el pescado a nadie",
       "teoría del pescado",
       "fumarse un Davidoff",
-      "no comprarse todo el cerdo"
+      "no comprarse todo el cerdo",
+      "Matriz Recuenco de Compra de Pescado",
+      "a tope con él",
+      "ojito sesgos",
+      "ojito verificar información"
     ],
     "related": [
       "bothism",
       "chavesnogalismo",
       "disonancia-cognitiva",
+      "ni-puto-caso",
       "pompismo",
       "sensemaking",
-      "zelotes"
+      "sesgo",
+      "umbral-cunado-y-fanatico",
+      "zelotes",
+      "zona-netapadeh"
     ],
     "sources": [
       {
@@ -4255,6 +4267,209 @@ export const CONCEPTS: Concept[] = [
     ],
     "domains": null,
     "glossaryUrl": "https://turrero.vercel.app/turra/1981980820278591851",
+    "isPillar": false
+  },
+  {
+    "slug": "ni-puto-caso",
+    "term": "Ni puto caso",
+    "familyId": "mente",
+    "tier": "deep",
+    "short": "Cuadrante de descarte radical en la Matriz de Compra de Pescado —bajo conocimiento y alta inversión emocional— y, en su reverso irónico («puto caso no me hacéis ni»), el destino habitual de los diagnósticos tempranos ignorados.",
+    "analogy": "Como discutir las reglas de la termodinámica con alguien que grita en la barra del bar tras leer dos titulares: entrar al trapo solo quema tu energía y valida el ruido.",
+    "howToApply": "Cuando detectes bajo conocimiento contextual sumado a alta carga emocional, aplica higiene mental radical: no debatas, no verifiques y protege tu tiempo. Y cuando seas tú quien diagnostica, recuerda que tener razón sin Factor X ni sensemaking acaba en «puto caso no me hacéis ni».",
+    "antiPattern": "Perder horas intentando convencer con datos fríos a alguien que está por debajo del Umbral Cuñado y por encima del Umbral Fanático, o indignarte por no ser escuchado cuando no has construido el puente cognitivo.",
+    "paragraphs": [
+      "En la Matriz Recuenco de Compra de Pescado, «Ni puto caso» es el veredicto operativo del cuadrante inferior derecho: la intersección letal entre bajo conocimiento contextual de lo que se habla y alta inversión emocional en el tema. Aquí no vale «verificar información» ni «filtrar sesgos», porque no hay señal que rescatar; la única respuesta racional para preservar el foco y el hígado es pasar de largo.",
+      "El término tiene además un eco icónico y socarrón en El Turrero Post: la coletilla «puto caso no me hacéis ni» (o «saber cómo funciona el tema y lograr que nadie te haga ni puto caso»). Recuenco la emplea cada vez que recapitula avisos estratégicos —como la decadencia del marketing extractivo o el fraude publicitario— que la industria ignoró durante años hasta que la realidad los confirmó, demostrando que tener razón sin Factor X, timing ni sensemaking rara vez mueve un sistema."
+    ],
+    "origin": "Javier G. Recuenco (Matriz de Compra de Pescado / El Turrero Post)",
+    "aliases": [
+      "ni puto caso",
+      "puto caso no me hacéis ni",
+      "puto caso me hacéis ni",
+      "cuadrante ni puto caso",
+      "ignorar con criterio"
+    ],
+    "related": [
+      "espiral-del-pa-que",
+      "eta",
+      "factor-x",
+      "matriz-de-compra-de-pescado",
+      "sensemaking",
+      "truth-coping",
+      "umbral-cunado-y-fanatico",
+      "zelotes",
+      "zona-netapadeh"
+    ],
+    "sources": [
+      {
+        "threadId": "1804386948938699148",
+        "title": "La importancia del sensemaking en la toma de decisiones y la inteligencia humana",
+        "url": "https://turrero.vercel.app/turra/1804386948938699148"
+      },
+      {
+        "threadId": "1763816753929347384",
+        "title": "El impacto del deseo de tener razón en múltiples contextos",
+        "url": "https://turrero.vercel.app/turra/1763816753929347384"
+      },
+      {
+        "threadId": "1357937382318886913",
+        "title": "Si usted está ideologizado, no tiene por qué sufrir como yo y puede hacerme unfollow tranquilamente",
+        "url": "https://turrero.vercel.app/turra/1357937382318886913"
+      },
+      {
+        "threadId": "1943924463415820480",
+        "title": "CPS y el Insight Lab: Soluciones creativas para el marketing complejo",
+        "url": "https://turrero.vercel.app/turra/1943924463415820480"
+      }
+    ],
+    "books": [
+      {
+        "title": "El arte de tener siempre la razón",
+        "author": "Arthur Schopenhauer",
+        "url": "https://www.goodreads.com/search?q=El+arte+de+tener+siempre+la+razon+Schopenhauer"
+      },
+      {
+        "title": "Por qué creemos en mierdas: Cómo nos engañamos a nosotros mismos",
+        "author": "Ramón Nogueras",
+        "url": "https://www.goodreads.com/es/book/show/51825715"
+      }
+    ],
+    "domains": null,
+    "glossaryUrl": "https://turrero.vercel.app/turra/1763816753929347384",
+    "isPillar": false
+  },
+  {
+    "slug": "zona-netapadeh",
+    "term": "Zona NETAPADEH",
+    "familyId": "mente",
+    "tier": "deep",
+    "short": "Gran franja centro-inferior de riesgo en la Matriz de Compra de Pescado donde se concentra la mayor parte del ruido opinador: conocimiento insuficiente o a medias combinado con carga emocional que cruza ambos umbrales.",
+    "analogy": "El puesto de la lonja con luz bonita y cartel llamativo donde el pescado no huele todavía a podrido a diez metros, pero en cuanto lo cocinas te arruina la cena.",
+    "howToApply": "Desconfía especialmente de los discursos intermedios que suenan seguros y razonables sin acreditar oficio real en ese contexto concreto; comprueba si están rozando el Umbral Cuñado o empujados por el Umbral Fanático antes de comprarles una sola premisa.",
+    "antiPattern": "Suponer que solo hay que protegerse de los fanáticos extremos y tragarse entero el pescado de la zona gris porque lleva envoltorio elocuente, traje corporativo o miles de «me gusta».",
+    "paragraphs": [
+      "En el mapa visual de la Matriz Recuenco de Compra de Pescado, la Zona NETAPADEH aparece como una amplia región translúcida centro-inferior que apenas roza la frontera del conocimiento experto y se extiende sobre «Ojito – Verificar información» y «Ni puto caso», atravesando simultáneamente el Umbral Cuñado y el Umbral Fanático.",
+      "A diferencia de la Zona Dave Snowden (rigor alto con distancia emocional) o incluso de la Zona Taleb (genialidad técnica que obliga a vigilar sus sesgos sobre el Umbral Fanático), la Zona NETAPADEH representa el hábitat real de casi toda la opinología de redes, tertulias y comités corporativos: gente que no domina de verdad el terreno contextual del que habla, pero posee suficiente familiaridad superficial y carga emocional para parecer convincente y arrastrar malas decisiones."
+    ],
+    "origin": "Javier G. Recuenco (Matriz Recuenco de Compra de Pescado)",
+    "aliases": [
+      "NETAPADEH",
+      "Zona NETAPADEH",
+      "zona gris del pescado",
+      "zona de ruido opinador"
+    ],
+    "related": [
+      "autoengano",
+      "efecto-gell-mann",
+      "matriz-de-compra-de-pescado",
+      "ni-puto-caso",
+      "pompismo",
+      "sesgo",
+      "umbral-cunado-y-fanatico",
+      "zelotes"
+    ],
+    "sources": [
+      {
+        "threadId": "1804386948938699148",
+        "title": "La importancia del sensemaking en la toma de decisiones y la inteligencia humana",
+        "url": "https://turrero.vercel.app/turra/1804386948938699148"
+      },
+      {
+        "threadId": "1357937382318886913",
+        "title": "Si usted está ideologizado, no tiene por qué sufrir como yo y puede hacerme unfollow tranquilamente",
+        "url": "https://turrero.vercel.app/turra/1357937382318886913"
+      },
+      {
+        "threadId": "1753677668996837620",
+        "title": "Tercera y última parte del pompismo: El peligro del idealismo y la obsesión",
+        "url": "https://turrero.vercel.app/turra/1753677668996837620"
+      }
+    ],
+    "books": [
+      {
+        "title": "Black-And-White Thinking: The Burden of a Binary Brain in a Complex World",
+        "author": "Kevin Dutton",
+        "url": "https://www.goodreads.com/book/show/53359432-black-and-white-thinking"
+      },
+      {
+        "title": "Por qué creemos en mierdas: Cómo nos engañamos a nosotros mismos",
+        "author": "Ramón Nogueras",
+        "url": "https://www.goodreads.com/es/book/show/51825715"
+      }
+    ],
+    "domains": null,
+    "glossaryUrl": "https://turrero.vercel.app/turra/1804386948938699148",
+    "isPillar": false
+  },
+  {
+    "slug": "umbral-cunado-y-fanatico",
+    "term": "Umbral Cuñado y Umbral Fanático",
+    "familyId": "mente",
+    "tier": "deep",
+    "short": "Las dos líneas de corte de la Matriz de Compra de Pescado: el suelo mínimo de conocimiento contextual (Umbral Cuñado) y el techo de inversión emocional donde la amígdala secuestra el juicio (Umbral Fanático).",
+    "analogy": "Los dos controles de calidad antes de comprar en la lonja: si el pescado baja de temperatura mínima (Umbral Cuñado) está pasado; si el vendedor grita ofendido cuando lo hueles (Umbral Fanático), te está ocultando algo.",
+    "howToApply": "Evalúa siempre ambos umbrales por separado y tema por tema: alguien puede estar muy por encima del Umbral Cuñado en su oficio —como la Zona Taleb— y aun así cruzar el Umbral Fanático cuando toca sus dogmas, o caer bajo el Umbral Cuñado en cuanto opina fuera de su especialidad.",
+    "antiPattern": "Creer que un alto cociente intelectual o prestigio previo te protege de cruzar el Umbral Fanático, o asumir que la autoridad ganada en un dominio se traslada automáticamente al siguiente.",
+    "paragraphs": [
+      "La fuerza práctica de la Matriz Recuenco de Compra de Pescado no está solo en sus cuatro cuadrantes, sino en las dos fronteras que los atraviesan: el Umbral Cuñado (horizontal, sobre el eje de conocimiento) y el Umbral Fanático (vertical, sobre el eje de inversión emocional). Ambos son estrictamente contextuales y no trasladables: la misma persona puede habitar la Zona Dave Snowden al hablar de sistemas complejos y despeñarse bajo el Umbral Cuñado cinco minutos después opinando de geopolítica.",
+      "Esta separación explica por qué Recuenco coloca a la Zona Taleb en el cuadrante superior derecho cabalgando justo sobre el Umbral Fanático: el conocimiento experto altísimo no inmuniza contra la inversión emocional ni contra la reacción amigdalina del zelote. Distinguir los dos umbrales permite rescatar el oro analítico de mentes apasionadas sin comprar sus excesos, y cortar de raíz el ruido de quien ni sabe ni escucha."
+    ],
+    "origin": "Javier G. Recuenco (Matriz Recuenco de Compra de Pescado)",
+    "aliases": [
+      "umbral cuñado",
+      "umbral fanático",
+      "zona Dave Snowden",
+      "zona Taleb",
+      "cuñadismo"
+    ],
+    "related": [
+      "bothism",
+      "efecto-gell-mann",
+      "matriz-de-compra-de-pescado",
+      "ni-puto-caso",
+      "sensemaking",
+      "sesgo",
+      "skin-in-the-game",
+      "zelotes",
+      "zona-netapadeh"
+    ],
+    "sources": [
+      {
+        "threadId": "1357937382318886913",
+        "title": "Si usted está ideologizado, no tiene por qué sufrir como yo y puede hacerme unfollow tranquilamente",
+        "url": "https://turrero.vercel.app/turra/1357937382318886913"
+      },
+      {
+        "threadId": "1804386948938699148",
+        "title": "La importancia del sensemaking en la toma de decisiones y la inteligencia humana",
+        "url": "https://turrero.vercel.app/turra/1804386948938699148"
+      },
+      {
+        "threadId": "1616684654269980673",
+        "title": "La división en bandos más o menos en términos de derecha/izquierda hasta que leí a Haidt",
+        "url": "https://turrero.vercel.app/turra/1616684654269980673"
+      }
+    ],
+    "books": [
+      {
+        "title": "Skin in the Game: Hidden Asymmetries in Daily Life",
+        "author": "Nassim Nicholas Taleb",
+        "url": "https://www.goodreads.com/search?q=Skin+in+the+Game+Nassim+Nicholas+Taleb"
+      },
+      {
+        "title": "Cynefin - Weaving Sense-Making into the Fabric of Our World",
+        "author": "Dave Snowden",
+        "url": "https://www.goodreads.com/search?q=Cynefin+Weaving+Sense-Making+Dave+Snowden"
+      },
+      {
+        "title": "The Righteous Mind: Why Good People are Divided by Politics and Religion",
+        "author": "Jonathan Haidt",
+        "url": "https://www.goodreads.com/book/show/11324722-the-righteous-mind"
+      }
+    ],
+    "domains": null,
+    "glossaryUrl": "https://turrero.vercel.app/turra/1357937382318886913",
     "isPillar": false
   },
   {
@@ -6497,7 +6712,10 @@ export const CONCEPTS: Concept[] = [
       "espiral-del-silencio",
       "facciones-lanares",
       "matriz-de-compra-de-pescado",
-      "pompismo"
+      "ni-puto-caso",
+      "pompismo",
+      "umbral-cunado-y-fanatico",
+      "zona-netapadeh"
     ],
     "sources": [
       {

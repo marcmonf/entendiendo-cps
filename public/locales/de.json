@@ -100,7 +100,7 @@
     "coreCreditPost": ", zusammengestellt von der CPS-Community aus den Turras von Javier G. Recuenco.",
     "indexEyebrow": "El Turrero Post · 9 Konstellationen · 4 Ebenen",
     "indexTitle": "Atlas des Complex Problem Solving",
-    "indexSubtitle": "Alle 121 Konzepte von Javier G. Recuenco im Klartext erklärt — mit Praxisbezug, Tiefenlektüre aus 263 Turras und zitierten Büchern.",
+    "indexSubtitle": "Alle 124 Konzepte von Javier G. Recuenco im Klartext erklärt — mit Praxisbezug, Tiefenlektüre aus 263 Turras und zitierten Büchern.",
     "indexCountBadge": "{visible} von {total} Konzepten",
     "indexQuickStartTitle": "Hier starten",
     "indexQuickStartSub": "Route mit 8 Stationen",
@@ -325,7 +325,7 @@
     {
       "id": "welcome",
       "title": "Willkommen im CPS-Observatorium",
-      "description": "Hier findest du 121 Konzepte des Complex Problem Solving in 9 Konstellationen und 4 Tiefenebenen — vom Klartext bis zur Lektüre der 263 Original-Turras. Klicke auf eine Konstellation, um ihre Zweige aufzuklappen, oder auf die Sonne im Zentrum für die 4 Säulen und 5 Attraktoren.",
+      "description": "Hier findest du 124 Konzepte des Complex Problem Solving in 9 Konstellationen und 4 Tiefenebenen — vom Klartext bis zur Lektüre der 263 Original-Turras. Klicke auf eine Konstellation, um ihre Zweige aufzuklappen, oder auf die Sonne im Zentrum für die 4 Säulen und 5 Attraktoren.",
       "tip": "Ziehe den Hintergrund, um dich frei am Sternenhimmel zu bewegen."
     },
     {
@@ -360,7 +360,7 @@
       "id": "controls",
       "target": "controls",
       "title": "Zoom, Zentrieren & Alle aufklappen",
-      "description": "Mit diesen Bedienelementen kannst du hineinzoomen (+), herauszoomen (−), die Ansicht zentrieren oder alle 121 Sterne mit einem Klick gleichzeitig aufklappen.",
+      "description": "Mit diesen Bedienelementen kannst du hineinzoomen (+), herauszoomen (−), die Ansicht zentrieren oder alle 124 Sterne mit einem Klick gleichzeitig aufklappen.",
       "tip": "Du kannst auch mit dem Mausrad zoomen oder auf Handy und Tablet mit zwei Fingern aufziehen."
     }
   ],
@@ -368,7 +368,7 @@
     {
       "id": "m-welcome",
       "title": "Willkommen im CPS-Observatorium",
-      "description": "Dich erwarten 121 Konzepte des Complex Problem Solving von Javier G. Recuenco in 9 Konstellationen. Tippe auf eine Karte für ihre 4 Ebenen: Klartext, Praxis, Vertiefung (263 Turras) und Quellen.",
+      "description": "Dich erwarten 124 Konzepte des Complex Problem Solving von Javier G. Recuenco in 9 Konstellationen. Tippe auf eine Karte für ihre 4 Ebenen: Klartext, Praxis, Vertiefung (263 Turras) und Quellen.",
       "tip": "Starte mit der geführten Route „Hier starten“ oder filtere nach Familie."
     },
     {
@@ -3528,53 +3528,57 @@
     },
     "matriz-de-compra-de-pescado": {
       "term": "Fischkauf-Matrix",
-      "short": "Heuristik zur geistigen Hygiene: Niemandem den gesamten Fischbestand abkaufen! Du kannst das Genie eines Denkers auf seinem Fachgebiet nutzen, ohne seinen Unsinn auf anderen Feldern zu schlucken.",
-      "analogy": "Beim Fischhändler nur den fangfrischen Seehecht einpacken und die zweifelhaften Krabben liegen lassen — statt den ganzen Stand leerzukaufen oder den Händler auf Lebenszeit zu boykottieren.",
-      "howToApply": "Trenne jede Idee vom Prestige oder dem Lager des Absenders: Prüfe nüchtern, welche Bausteine taugen und was bloß Ideologie, Ego oder Ausflug auf fremdes Terrain ist.",
-      "antiPattern": "Zum eifernden Jünger zu mutieren, der jeden Bockmist seines Gurus verteidigt — oder das gesamte Lebenswerk von jemandem zu canceln, sobald er abseits seines Fachs Unfug redet.",
+      "short": "Eine 2×2-Heuristik geistiger Hygiene, die kontextuelles Fachwissen mit emotionaler Bindung kreuzt, um zu entscheiden, wem man Ideen abkauft — und wann man weitergeht —, ohne jemandem den ganzen Stand abzunehmen.",
+      "analogy": "Auf dem Fischmarkt nur den frischen Seehecht kaufen, den der Händler wirklich beherrscht, und die fragwürdigen Meeresfrüchte liegen lassen — statt den ganzen Stand zu kaufen oder ihn lebenslang zu boykottieren.",
+      "howToApply": "Verorte jede Aussage auf den beiden kontextabhängigen, nicht übertragbaren Achsen: echtes Fachwissen im Thema und emotionale Bindung. Bei «Voll dabei» zugreifen, bei «Vorsicht – Biases» filtern, bei «Infos prüfen» verifizieren und bei «Ni puto caso» ignorieren.",
+      "antiPattern": "Als blinder Zelot jeden Fehltritt seines Idols verteidigen, ein ganzes wertvolles Werk wegen eines Ausrutschers außerhalb der Fachdomäne canceln oder im Rauschen der Zone NETAPADEH landen.",
       "paragraphs": [
-        "Recuenco prägte diesen Begriff, um jenen „Stich im Gehirn kognitiv zu lindern, den man spürt, wenn jemand, den man auf einem Gebiet schätzt, sich auf einem anderen genüsslich eine Davidoff anzündet“. Er definiert sie als Memento Mori gegen Schwarz-Weiß-Denken und Personenkult: keine Scheu davor haben, zwei Leitsätze von Keynes anzuwenden, ohne gleich Keynesianer zu sein; Taleb, Snowden oder Mark Ritson bewundern, ohne zum blinden Eiferer zu werden; oder über Pikettys pompistische Thesen schmunzeln, während man seine Graphic Novel genießt. Niemand ist vollkommen verblödet und niemand unfehlbar — man muss nicht das ganze Schwein kaufen, wenn man bloß Koteletts will."
+        "Recuenco erfand diesen Ausdruck, um kognitiv «jenen Stich im Gehirn zu lindern, wenn man liest, wie jemand, den man in einem Fach schätzt, in einem anderen eine Davidoff raucht». Er bezeichnet ihn als Memento Mori gegen Schwarz-Weiß-Denken und Personenkult: zwei Maximen von Keynes nutzen, ohne Keynesianer zu sein; Taleb, Snowden oder Mark Ritson bewundern, ohne zum Zeloten zu werden; über Pikettys ökonomischen Pompismo lachen und zugleich seine Graphic Novel loben. Niemand ist völlig unfehlbar oder völlig wertlos.",
+        "In seiner visuellen 2×2-Fassung kreuzt Recuenco zwei strikt kontextabhängige, nicht übertragbare Achsen: Sachkenntnis im Thema (vertikal) und Emotionale Bindung ans Wissensgebiet (horizontal). Daraus entstehen vier Quadranten — «Voll dabei», «Vorsicht – Biases», «Vorsicht – Infos prüfen» und «Ni puto caso» —, durchzogen von Stammtisch-Schwelle (Umbral Cuñado) und Fanatiker-Schwelle (Umbral Fanático), sowie drei markante Regionen: Zone Dave Snowden, Zone Taleb (direkt auf der Fanatiker-Schwelle) und die breite Zone NETAPADEH."
       ],
       "origin": "Javier G. Recuenco",
       "aliases": [
         "Fischkauf-Matrix",
         "niemandem den gesamten Fischbestand abkaufen",
         "Fischtheorie",
-        "sich eine Davidoff anzünden",
-        "nicht das ganze Schwein kaufen"
+        "eine Davidoff rauchen",
+        "Recuenco-Fischkauf-Matrix",
+        "A tope con él",
+        "Ojito sesgos",
+        "Ojito verificar información"
       ],
       "domains": null,
       "deepDive": {
-        "thesis": "Niemand ist unfehlbar und niemand komplett wertlos: Zu lernen, welche Ideen man jemandem abkauft und welche man auf der Theke liegen lässt, ist ein wirksames Memento Mori gegen Schablonendenken und Fanatismus.",
+        "thesis": "Niemand ist unfehlbar und niemand gänzlich nutzlos: Wer kontextuelle Fachkenntnis mit emotionaler Bindung kreuzt, trennt sauber, welche Ideen er kauft, welche er prüft, welche er filtert und wann «Ni puto caso» gilt.",
         "essay": [
-          "Kaum eine Wortschöpfung bringt die intellektuelle Hygiene von Javier G. Recuenco so auf den Punkt wie die Fischkauf-Matrix. Er selbst begründet ihre Entstehung präzise: „um jenen Stich im Gehirn kognitiv zu lindern, den man spürt, wenn jemand, den man auf einem Gebiet schätzt, sich auf einem anderen genüsslich eine Davidoff anzündet“. In einer Zeit, die vom binären Denken beherrscht wird — jenem Schwarz-Weiß-Muster, das dazu verleitet, das eigene Lager bedingungslos anzuhimmeln und den Gegner komplett zu canceln —, wirkt die Regel erlösend simpel: Du kannst niemandem den gesamten Fischbestand abkaufen, genauso wenig wie du das ganze Schwein brauchst, wenn du bloß Koteletts braten willst.",
-          "Das Prinzip demontiert sowohl Guru-Anbetung als auch Stammes-Cancelling. Recuenco nutzt zwei Maximen von Keynes, ohne sich als Keynesianer zu bezeichnen, und hegt tiefe Bewunderung für Nassim Taleb, Dave Snowden oder Mark Ritson, ohne zu ihrem devoten Jünger oder Zeloten zu mutieren, wenn sie übers Ziel hinausschießen. Diese Haltung verschwistert sich eng mit Bothism und Chavesnogalismus: zu erkennen, dass formale Brillanz, IQ und ideologischer Bias auf völlig unabhängigen Achsen liegen. Hochintelligente, dogmatisch verblendete Köpfe errichten bildschöne Luftschlösser, während jemand, mit dem du wirtschaftspolitisch überkreuz liegst, dir ein Meisterwerk in grafischer Erzählkunst oder Strategie schenken kann.",
-          "Im CPS fungiert die Fischkauf-Matrix als doppelter Überlebensmechanismus. Nach außen erlaubt sie dir, brauchbare Substanz aus jeder Disziplin, jedem Autor oder Widersacher herauszufiltern, ohne ideologische Reinheitszertifikate einzufordern — eine unabdingbare Voraussetzung für kognitive Orchestrierung. Nach innen dient sie als Memento Mori, das dich an deine eigene Fehlbarkeit erinnert, sobald du dein angestammtes Terrain verlässt. Sie kennt nur eine klare Grenze, die Recuenco beim Thema Sensemaking zieht: Sie taugt für den produktiven Streit mit Gegenmeinungen und Nuancen; stößt die Debatte jedoch an die tiefste Identität und das Lebensnarrativ des Gegenübers, sollte man bremsen und Leber wie Lebenszeit schonen."
+          "Kaum eine Wortschöpfung bringt Javier G. Recuencos geistige Hygiene so treffend auf den Punkt wie die Fischkauf-Matrix. Er prägte sie, «um jenen Stich im Gehirn zu lindern, wenn man liest, wie eine im eigenen Feld geschätzte Person in einem anderen eine Davidoff raucht». In einer Zeit des binären Gehirns, das Verbündete pauschal vergöttert und Gegner komplett cancelt, befreit die Grundregel: Man kauft niemandem den gesamten Fisch ab — genau wie man kein ganzes Schwein kauft, wenn man nur Koteletts will.",
+          "In der 2×2-Grafik operationalisiert Recuenco diese Haltung über zwei strikt kontextabhängige, nicht übertragbare Achsen: Sachkenntnis im Thema (vertikal) und Emotionale Bindung (horizontal). Ihr Schnittpunkt ergibt vier klare Urteile — «Voll dabei», «Vorsicht – Biases», «Infos prüfen» und «Ni puto caso» —, gegliedert durch Stammtisch-Schwelle und Fanatiker-Schwelle. So wird sichtbar, warum die Zone Dave Snowden sachliche Tiefe mit Distanz verbindet, warum die Zone Taleb direkt auf der Fanatiker-Schwelle analytisches Gold liefert und warum sich fast das gesamte Meinungsrauschen in der Zone NETAPADEH staut.",
+          "Im CPS dient die Matrix als doppelter Schutzmechanismus. Nach außen erlaubt sie, nützliche Werkzeuge aus jeder Disziplin oder sogar von Rivalen zu gewinnen, ohne ideologische Reinheit zu fordern — unverzichtbar für kognitive Orchestrierung. Nach innen mahnt sie als Memento Mori zur eigenen Bescheidenheit außerhalb der Kernkompetenz. Ihre Grenze ist klar: Sobald ein Streit die Fanatiker-Schwelle überschreitet und das identitätsstiftende Sensemaking des Gegenübers trifft, sollte man abbremsen und Zeit wie Nerven schonen."
         ],
         "keyInsights": [
-          "Die Matrix entstand, um ohne Dissonanz oder Zynismus damit klarzukommen, wenn ein Meister seines Fachs abseits seiner Domäne hanebüchenen Unsinn verzapft.",
-          "„Niemandem den gesamten Fischbestand abkaufen“ impft gegen zwei Seiten derselben Medaille: unkritischen Personenkult und das Total-Cancelling einer wertvollen Quelle wegen einer Meinungsverschiedenheit.",
-          "Fachkompetenz, Erzähltalent und Weltanschauung laufen auf getrennten Achsen: Du kannst pompistische Thesen getrost verwerfen und dennoch die brillanten Einsichten desselben Autors auf anderer Ebene nutzen.",
-          "Sie ist ein Memento Mori in beide Richtungen: Sie erinnert an die blinden Flecken unserer Vorbilder wie an die eigenen — zieht sich aber klug zurück, wenn Diskussionen an den unantastbaren Kern des Sensemakings rühren."
+          "Beide Achsen — Fachwissen und emotionale Bindung — sind strikt kontextabhängig und nicht übertragbar: Wer in einem Feld glänzt, kann im nächsten unter die Stammtisch-Schwelle stürzen.",
+          "«Niemandem den ganzen Fisch abkaufen» schützt vor zwei spiegelbildlichen Extremen: kritikloser Guru-Verehrung und totaler Stammes-Cancelung.",
+          "Zone Dave Snowden und Zone Taleb zeigen, dass fachliche Brillanz und emotionale Verzerrung auf unabhängigen Achsen verlaufen.",
+          "Zone NETAPADEH und der Quadrant «Ni puto caso» bündeln das Gros öffentlichen Rauschens: Zu wissen, wann man prüft, filtert oder weitergeht, spart wertvolle kognitive Energie."
         ],
         "threadExamples": [
           {
-            "title": "Keynes, Taleb, Snowden und Mark Ritson: Bewundern ohne Zelotentum",
-            "detail": "In seinen Threads über Ideologie und Bothism erklärt Recuenco, dass er keynesianische Grundsätze anwendet, ohne Keynesianer zu sein, und Taleb, Snowden sowie Ritson hochschätzt — wohl wissend, wo sie überdrehen —, ohne ihr Komplettpaket zu kaufen; getreu dem Bild, dass man nicht das ganze Schwein braucht, um Koteletts zu essen."
+            "title": "Zone Dave Snowden vs. Zone Taleb: bewundern ohne Zelot zu werden",
+            "detail": "In seinen Threads zu Ideologie und Bothism erklärt Recuenco, dass er Keynes-Maximen nutzt, ohne Keynesianer zu sein, und Taleb, Snowden sowie Mark Ritson schätzt — mit Snowden bei «Voll dabei» und Taleb genau auf der Fanatiker-Schwelle bei «Vorsicht – Biases» — ohne je das Gesamtpaket zu kaufen."
           },
           {
-            "title": "Piketty als Comic, Alan Moore und Richard Rumelt im Hörsaal von Anderson",
-            "detail": "Bei der Erkundung des Comics als Vehikel des Pompismus zeigt Recuenco die Matrix in Aktion: Er spottet über Thomas Pikettys Wirtschaftsthesen, lobt aber die Comic-Adaption von „Das Kapital im 21. Jahrhundert“ auf Augenhöhe mit Chris Claremont, bewundert Alan Moores Schaffen trotz dessen Ideologie und zitiert seinen Schwager — Rumelt-Schüler in Anderson —, der den Strategie-Guru als unerträglichen Professor in Erinnerung hat."
+            "title": "Piketty als Comic, Alan Moore und Richard Rumelt an der Anderson School",
+            "detail": "In seiner Analyse von Comics und Pompismo zeigt Recuenco die Matrix live: Er spottet über Pikettys Ökonomie, lobt aber die Comic-Adaption von «Kapital und Ideologie», schätzt Alan Moores Handwerk trotz Ideologie und zitiert seinen Schwager über den brillanten, aber als Dozent unerträglichen Strategen Rumelt."
           }
         ],
         "quote": {
-          "text": "Ich habe die Fischkauf-Matrix erfunden, um jenen Stich im Gehirn kognitiv zu lindern, den man spürt, wenn jemand, den man auf einem Gebiet schätzt, sich auf einem anderen genüsslich eine Davidoff anzündet. Sie ist ein Memento Mori.",
-          "sourceTitle": "Die Bedeutung von Sensemaking für Entscheidungsfindung und menschliche Intelligenz"
+          "text": "Ich habe die Fischkauf-Matrix gebaut, um kognitiv jenen Stich im Gehirn zu lindern, wenn man liest, wie jemand, den man in einem Fach schätzt, in einem anderen eine Davidoff raucht. Sie ist ein Memento Mori.",
+          "sourceTitle": "Die Bedeutung von Sensemaking für Entscheidungen und menschliche Intelligenz"
         },
         "reflectionQuestions": [
-          "Welchem Autor, Vorgesetzten oder Vordenker kaufst du heute unbesehen „den gesamten Fischbestand“ ab, ohne zu hinterfragen, ob er sein Kompetenzfeld längst verlassen hat?",
-          "Welche glänzende Idee verwirfst du reflexartig nur deshalb, weil sie von jemandem stammt, dessen Politik, Stil oder Weltanschauung du ablehnst?",
-          "Auf welchem Terrain abseits deiner Domäne läufst du selbst Gefahr, dir im Glanz deiner Fachautorität „eine Davidoff anzuzünden“?"
+          "Welchem Autor, Vorgesetzten oder Vordenker kaufst du heute «den ganzen Fisch» ab, ohne seine beiden kontextuellen Achsen zu prüfen?",
+          "Welche wertvolle Idee verwirfst du automatisch, nur weil sie aus «Vorsicht – Biases» oder außerhalb deines Lagers kommt?",
+          "In welcher jüngsten Debatte bist du selbst in die Zone NETAPADEH gerutscht, indem du Autorität aus einem anderen Feld übertragen hast?"
         ]
       }
     },
@@ -6669,6 +6673,165 @@
           "Welcher Teil der Daten, die dein Unternehmen heute sammelt, mündet in einen expliziten Mehrwert für den Kunden — und was davon ist reine, intransparente Datenabschöpfung?",
           "Verwechselst du das Bombardieren mit scheinbar maßgeschneiderten Botschaften damit, dir die Aufmerksamkeit eines Menschen in einem konkreten Kontext wirklich zu verdienen?",
           "Wenn du KI in die Kundenbeziehung einbindest: Gestaltest du sie für den Aufbau reziproker Relevanz oder bloß, um denselben Spam zu skalieren, der die Kunden ohnehin längst immunisiert hat?"
+        ]
+      }
+    },
+    "ni-puto-caso": {
+      "term": "Ni puto caso",
+      "short": "Der radikale Ignorier-Quadrant der Fischkauf-Matrix — geringes Wissen bei hoher emotionaler Bindung — und im ironischen Spiegelbild («puto caso no me hacéis ni») das typische Schicksal frühzeitiger, ignorierter CPS-Diagnosen.",
+      "analogy": "Wie an der Theke über Thermodynamik mit jemandem zu streiten, der nach zwei Schlagzeilen brüllt: Einzusteigen verbrennt nur Energie und verstärkt den Lärm.",
+      "howToApply": "Trifft fehlende Sachkenntnis auf hohe emotionale Hitze, gilt konsequente geistige Hygiene: nicht debattieren, nicht prüfen, Zeit schützen. Und wenn du selbst diagnostizierst, denk daran: Recht zu haben ohne Faktor X und Sensemaking endet bei «puto caso no me hacéis ni».",
+      "antiPattern": "Stundenlang mit kalten Daten jemanden überzeugen wollen, der unter der Stammtisch-Schwelle und jenseits der Fanatiker-Schwelle steht, oder sich empören, wenn man keine kognitive Brücke gebaut hat.",
+      "paragraphs": [
+        "In der Recuenco-Fischkauf-Matrix ist «Ni puto caso» (komplett ignorieren) das operative Urteil im unteren rechten Quadranten: die fatale Schnittmenge aus fehlender Sachkenntnis und hoher emotionaler Aufladung. Hier gibt es kein Signal zu retten; die einzige rationale Reaktion zum Schutz von Fokus und Nerven ist konsequentes Ignorieren.",
+        "Zugleich hat die Wendung in El Turrero Post ein berühmtes ironisches Echo: Recuencos wiederkehrenden Stoßseufzer «puto caso no me hacéis ni» («hört ja doch keiner hin»). Er nutzt ihn immer dann, wenn er jahrealte strategische Warnungen — etwa zum Niedergang des extraktiven Marketings oder zu Werbebetrug — hervorholt, die ignoriert wurden, bis die Realität zuschlug."
+      ],
+      "origin": "Javier G. Recuenco (Fischkauf-Matrix / El Turrero Post)",
+      "aliases": [
+        "ni puto caso",
+        "puto caso no me hacéis ni",
+        "puto caso me hacéis ni",
+        "komplett ignorieren",
+        "konsequent ausblenden"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "Wo geringe Sachkenntnis auf hohe emotionale Bindung trifft, belehrt Debattieren niemanden: «Ni puto caso» ist geistige Hygiene, während das ironische Gegenstück («puto caso no me hacéis ni») daran erinnert, dass Recht haben ohne Faktor X nichts bewegt.",
+        "essay": [
+          "Unten rechts in der Recuenco-Fischkauf-Matrix steht das undiplomatischste und zugleich befreiendste Urteil des gesamten Modells: «Ni puto caso». Es markiert die Kollision aus mangelnder Fachkenntnis (unter der Stammtisch-Schwelle) und überbordender emotionaler Bindung (jenseits der Fanatiker-Schwelle). Wer hier mit Daten und Logik antritt, verschwendet nicht nur Energie — kognitive Dissonanz gräbt den Schützengraben meist noch tiefer.",
+          "In El Turrero Post existiert der Ausdruck jedoch auch spiegelverkehrt als eines von Recuencos Markenzeichen: «puto caso no me hacéis ni». Mit trockenem Sarkasmus nutzt er ihn, wenn er frühere Diagnosen zum Verfall des Digitalmarketings oder zu Adtech-Betrug rekapituliert, die jahrelang verhallten, bis die Krise eintrat. In seinem Text über die Überschätzung des Rechthabens fasst er das Paradox präzise zusammen: «wissen, wie die Sache läuft, und erreichen, dass einem kein Mensch zuhört».",
+          "Zusammen liefern beide Seiten eine Kernlektion des CPS. Als Empfänger brauchst du den gnadenlosen Filter «Ni puto caso», um deine Aufmerksamkeit nicht an fanatisches Rauschen zu verschenken; als Problemlöser musst du begreifen, dass analytische Korrektheit ohne Sensemaking, Agency, ETA und Faktor X im einsamen Club der Besserwisser endet."
+        ],
+        "keyInsights": [
+          "Der Quadrant «Ni puto caso» (geringes Wissen + hohe Emotion) ist der einzige Bereich, in dem selbst Nachprüfen verschwendete Mühe ist.",
+          "Debatten unterhalb der Stammtisch- und jenseits der Fanatiker-Schwelle füttern das Narrativ des Gegenübers statt sein Weltbild zu korrigieren.",
+          "Das Motiv «puto caso no me hacéis ni» zeigt das Kassandra-Syndrom im CPS: Zu früh recht zu haben nützt wenig, wenn das System nicht aufnahmebereit ist.",
+          "Echter Erfolg im CPS misst sich nicht am kurzen Dopamin des Rechthabens, sondern an realer Agency in komplexen Systemen."
+        ],
+        "threadExamples": [
+          {
+            "title": "Niedergang des Marketings und «puto caso no me hacéis ni»",
+            "detail": "In seiner Serie von 2025 über den Zerfall des klassischen Digitalmarketings und Werbebetrug fasst Recuenco jahrzehntelange ignorierte Warnungen mit seiner ikonischen Wendung zusammen: «es wird reichlich puto caso no me hacéis ni geben»."
+          },
+          {
+            "title": "Warum Rechthaben gegenüber Problemlösung überschätzt wird",
+            "detail": "In seiner Reflexion über den Drang zum Rechthaben schildert Recuenco ein frühes CPS-Projekt: Eine messerscharfe Diagnose ohne Rücksicht auf Faktor X und Sensemaking führte beim Kunden zu Totalverweigerung."
+          }
+        ],
+        "quote": {
+          "text": "Es wird eine gewisse Rückschau auf Dinge geben, die ich über die letzten Jahrzehnte festgehalten habe — nicht wenige — und reichlich «puto caso no me hacéis ni».",
+          "sourceTitle": "Das Marketing sinkt: Eine Branche verliert den Kurs und braucht Erneuerung"
+        },
+        "reflectionQuestions": [
+          "In welche berufliche oder Online-Debatte steckst du diese Woche Energie, obwohl dein Gegenüber klar in «Ni puto caso» steht?",
+          "Hat eine treffsichere Diagnose von dir schon einmal in «puto caso no me hacéis ni» geendet, weil Faktor X und Timing fehlten?",
+          "Was musst du an Vermittlung oder Anreizen ändern, um vom einsamen Rechthaben zu echter Wirksamkeit zu kommen?"
+        ]
+      }
+    },
+    "zona-netapadeh": {
+      "term": "Zone NETAPADEH",
+      "short": "Die breite zentral-untere Gefahrenzone der Fischkauf-Matrix, in der sich das Gros öffentlichen Meinungsrauschens ballt: Halbwissen kombiniert mit emotionaler Aufladung quer über beide Schwellen.",
+      "analogy": "Der schick ausgeleuchtete Marktstand, an dem der Fisch auf zehn Meter noch nicht stinkt, aber in der Pfanne sofort das ganze Abendessen verdirbt.",
+      "howToApply": "Sei besonders misstrauisch gegenüber geschliffenen Mittelmaß-Thesen ohne echte Felderfahrung im konkreten Kontext; prüfe vor jeder Übernahme, ob sie die Stammtisch- oder Fanatiker-Schwelle reißen.",
+      "antiPattern": "Glauben, man müsse nur offensichtliche Extremisten meiden, und das Rauschen der Grauzone schlucken, weil es in Corporate-Jargon oder tausende Likes verpackt ist.",
+      "paragraphs": [
+        "In der visuellen Geometrie der Recuenco-Fischkauf-Matrix erscheint die Zone NETAPADEH als große halbtransparente Fläche im unteren Zentrum: Sie streift knapp die Unterkante der Experten-Quadranten, überdeckt den Kern von «Infos prüfen» und «Ni puto caso» und kreuzt sowohl die Stammtisch-Schwelle (Umbral Cuñado) als auch die Fanatiker-Schwelle (Umbral Fanático).",
+        "Anders als die Zone Dave Snowden (hohe Strenge mit emotionaler Distanz) oder die Zone Taleb (tiefes Handwerk, das auf der Fanatiker-Schwelle Bias-Filterung verlangt) ist die Zone NETAPADEH der eigentliche Lebensraum von Social-Media-Kommentatoren, Talkrunden und Gremien: oberflächliche Sprachgewandtheit plus emotionaler Einsatz, die überzeugend klingen und schlechte Entscheidungen auslösen."
+      ],
+      "origin": "Javier G. Recuenco (Recuenco-Fischkauf-Matrix)",
+      "aliases": [
+        "NETAPADEH",
+        "Zona NETAPADEH",
+        "Zone NETAPADEH",
+        "Grauzone des Meinungsrauschens"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "Die größte Informationsgefahr geht selten von offensichtlichen Fanatikern aus, sondern von der Zone NETAPADEH: jenem breiten zentral-unteren Gürtel, in dem Halbwissen und emotionale Bindung plausibel klingende Fehlurteile erzeugen.",
+        "essay": [
+          "Betrachtet man die Geometrie der Recuenco-Fischkauf-Matrix, sticht die Zone NETAPADEH sofort durch Größe und Lage hervor. Während Zone Dave Snowden und Zone Taleb präzise Inseln im oberen Fachbereich besetzen, dehnt sich die Zone NETAPADEH über das untere Zentrum aus: Sie berührt den unteren Rand der Expertenfelder, dominiert «Infos prüfen» und «Ni puto caso» und schneidet Stammtisch- wie Fanatiker-Schwelle zugleich.",
+          "Genau das macht sie heimtückischer als offenen Unsinn. Bewohner der Zone NETAPADEH wirken selten auf den ersten Blick ahnungslos oder hysterisch: Sie beherrschen aktuelle Buzzwords, zitieren frische Schlagzeilen und treten in Meetings, Podcasts oder Threads selbstsicher auf. Doch ihre echte kontextuelle Sachkenntnis trägt die Schlüsse nicht, während Ego, Lagerdenken oder Berufstrends jede Korrektur blockieren.",
+          "Für CPS-Praktiker ist das Erkennen der Zone NETAPADEH ein direktes Gegenmittel gegen den Gell-Mann-Amnesie-Effekt und Corporate-Pompismo. Fast alle mittelmäßigen Strategieentscheidungen entstehen hier: Gremien verwechseln verbale Geläufigkeit mit Systemverständnis und beschließen «Scheißlösungen» im warmen Konsens. Wer diese Zone erkennt, verlangt Praxisevidenz und Skin in the Game."
+        ],
+        "keyInsights": [
+          "Die Zone NETAPADEH liegt im unteren Zentrum der Matrix, weil dort das Gros des Alltagsrauschens sitzt: weder echte Meisterschaft noch emotionale Nüchternheit.",
+          "Sie kreuzt Stammtisch- und Fanatiker-Schwelle zugleich und mischt plausible Rhetorik mit tiefen blinden Flecken.",
+          "Sie ist gefährlicher als plumper Extremismus, weil ihre glatte Verpackung oberflächliche Filter in Unternehmen und Feeds passiert.",
+          "Der Ausweg verlangt kontextuelle Demut: prüfen, ob echtes Feldwissen vorliegt oder nur emotional aufgeladenes Nachplappern."
+        ],
+        "threadExamples": [
+          {
+            "title": "Visueller Kontrast zu Zone Dave Snowden und Zone Taleb",
+            "detail": "Im Diagramm liegt die Zone NETAPADEH bewusst unterhalb von Snowden und Taleb: Selbst nahe der Fanatiker-Schwelle liefert ein Meister im eigenen Feld Signal, während die untere Zone Überzeugung ohne Handwerk bündelt."
+          },
+          {
+            "title": "Management-Moden, Pompismo und Talkshow-Konsens",
+            "detail": "Wenn Führungskräfte oder Kommentatoren eine Tech-Welle ohne Praxiserfahrung, aber mit hoher Identitätsbindung predigen, entsteht klassischer Zone-NETAPADEH-Diskurs, den der Gell-Mann-Effekt für Außenstehende gefährlich glaubwürdig macht."
+          }
+        ],
+        "quote": {
+          "text": "Niemand ist völlig idiotisch oder völlig unfehlbar; die Gefahr liegt darin, nicht zu unterscheiden, wann jemand aus dem Handwerk spricht und wann er außerhalb seines Fachs eine Davidoff raucht.",
+          "sourceTitle": "Synthese der Recuenco-Fischkauf-Matrix"
+        },
+        "reflectionQuestions": [
+          "Welche Quelle, der du regelmäßig folgst, klingt geschliffen, operiert nüchtern betrachtet aber in der Zone NETAPADEH?",
+          "In welchen Branchendebatten verwechselst du sicheres Buzzword-Vokabular mit echter kontextueller Sachkenntnis?",
+          "Welche Praxisprüfung kannst du diese Woche einfordern, um eine Zone-NETAPADEH-Empfehlung früh zu entlarven?"
+        ]
+      }
+    },
+    "umbral-cunado-y-fanatico": {
+      "term": "Stammtisch- und Fanatiker-Schwelle",
+      "short": "Die beiden Trennlinien der Fischkauf-Matrix: das Mindestmaß kontextueller Sachkenntnis (Umbral Cuñado) und die emotionale Obergrenze, ab der die Amygdala das Urteil übernimmt (Umbral Fanático).",
+      "analogy": "Zwei Qualitätskontrollen auf dem Fischmarkt: Sinkt der Fisch unter die Kühltemperatur (Stammtisch-Schwelle), ist er verdorben; brüllt der Händler beleidigt, wenn du riechst (Fanatiker-Schwelle), verbirgt er etwas.",
+      "howToApply": "Prüfe beide Schwellen getrennt und Thema für Thema: Jemand kann im eigenen Handwerk hoch über der Stammtisch-Schwelle stehen — wie die Zone Taleb — und dennoch bei heiligen Dogmen die Fanatiker-Schwelle reißen, oder außerhalb seines Fachs sofort darunter stürzen.",
+      "antiPattern": "Glauben, hoher IQ oder Prestige schützten vor der Fanatiker-Schwelle, oder annehmen, Autorität aus einem Fachgebiet gelte automatisch im nächsten.",
+      "paragraphs": [
+        "Die analytische Schärfe der Recuenco-Fischkauf-Matrix liegt nicht nur in den vier Quadranten, sondern in ihren zwei Grenzlinien: der Stammtisch-Schwelle (Umbral Cuñado, horizontal auf der Wissensachse) und der Fanatiker-Schwelle (Umbral Fanático, vertikal auf der Emotionsachse). Beide tragen den ausdrücklichen Hinweis: «Kontextabhängig und nicht übertragbar».",
+        "Diese Trennung erklärt, warum Recuenco die Zone Taleb oben rechts genau auf der Fanatiker-Schwelle verortet: Selbst höchste Fachkompetenz immunisiert nicht gegen emotionale Bindung oder Amygdala-Reflexe des Zeloten. Wer beide Schwellen unterscheidet, rettet das analytische Gold leidenschaftlicher Denker, ohne ihre Auswüchse mitzukaufen."
+      ],
+      "origin": "Javier G. Recuenco (Recuenco-Fischkauf-Matrix)",
+      "aliases": [
+        "Umbral Cuñado",
+        "Umbral Fanático",
+        "Stammtisch-Schwelle",
+        "Fanatiker-Schwelle",
+        "Zone Dave Snowden",
+        "Zone Taleb"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "Glaubwürdigkeit bemisst sich nie pauschal am Prestige einer Person, sondern an zwei unabhängigen Grenzlinien je konkretem Thema: Überschreitet sie die Stammtisch-Schwelle echten Wissens — und hat sie die Fanatiker-Schwelle emotionaler Bindung gerissen?",
+        "essay": [
+          "Was die Recuenco-Fischkauf-Matrix von einer simplen Vier-Felder-Skizze unterscheidet, sind ihre beiden Schnittlinien: die Stammtisch-Schwelle (Umbral Cuñado) als horizontale Untergrenze realer Fachkenntnis und die Fanatiker-Schwelle (Umbral Fanático) als vertikale Grenze, hinter der emotionale Bindung das Denken kapert. Beide Achsen warnen unmissverständlich: «Kontextabhängig und nicht übertragbar».",
+          "Die Stammtisch-Schwelle entschärft fachfremden Autoritätsbias: Selbst ein Nobelpreisträger stürzt unter diese Linie, sobald er selbstgewiss über ein fremdes Handwerk urteilt. Die Fanatiker-Schwelle wiederum zerstört den Mythos, Intelligenz schütze vor Dogmatismus. Genau deshalb reitet die Zone Taleb hoch über der Stammtisch-Schwelle, aber mitten auf der Fanatiker-Schwelle: gewaltige analytische Höhe gepaart mit emotionaler Wucht, die bei Kernthemen Zeloten-Reflexe auslösen kann.",
+          "Demgegenüber verkörpert die Zone Dave Snowden das operative Ideal oben links («Voll dabei»): tiefe Meisterschaft bei genügender emotionaler Distanz für offene Analyse. Beide Schwellen als Doppelscanner einzusetzen — erst bei anderen, dann ehrlich bei sich selbst — verhindert sowohl Guru-Kult als auch Stammes-Cancelung."
+        ],
+        "keyInsights": [
+          "Beide Schwellen sind strikt kontextabhängig und nicht übertragbar: Mit jedem Themenwechsel verschieben sich die Koordinaten.",
+          "Die Stammtisch-Schwelle markiert den Mindestboden realer Praxis, unter dem verbale Gewissheit zu gefährlichem Lärm wird.",
+          "Die Fanatiker-Schwelle erinnert daran, dass Talent und IQ keinen Schutz vor der Amygdala bieten, sobald Identität im Spiel ist.",
+          "Die Zone Taleb auf der Fanatiker-Schwelle verkörpert die goldene Fischkauf-Regel: das fachliche Gold sichern, den Dogmatismus liegen lassen."
+        ],
+        "threadExamples": [
+          {
+            "title": "Zone Taleb auf der Fanatiker-Schwelle vs. Zone Dave Snowden bei «Voll dabei»",
+            "detail": "Recuenco nutzt zwei hochgeschätzte Denker, um die Unabhängigkeit der Achsen zu zeigen: Beide stehen bei Komplexität und Risiko weit über der Stammtisch-Schwelle, unterscheiden sich aber im Abstand zur Fanatiker-Schwelle."
+          },
+          {
+            "title": "Der gebildete Zelot und die Amygdala-Reaktion",
+            "detail": "Mit Verweis auf Jonathan Haidt betont Recuenco in seinen Ideologie-Threads, dass der IQ keine Rolle spielt: Sobald jemand die Fanatiker-Schwelle bei einer heiligen Idee überschreitet, arbeitet der Verstand als Anwalt des Stammes."
+          }
+        ],
+        "quote": {
+          "text": "Ich bin aus demselben Grund kein Keynesianer, aus dem ich weder Jünger von Taleb noch Zelot von Snowden bin. Man kann niemandem den gesamten Fisch abkaufen.",
+          "sourceTitle": "Wenn Sie ideologisiert sind, müssen Sie nicht wie ich leiden und können ruhig entfolgen"
+        },
+        "reflectionQuestions": [
+          "Bei welchem konkreten Thema merkst du heute, dass du selbst die Fanatiker-Schwelle überschreitest und Gegenargumente schwer erträgst?",
+          "Welchen brillanten Köpfen hörst du außerhalb ihres Fachs zu, wo sie tatsächlich unter der Stammtisch-Schwelle sprechen?",
+          "Wer in deiner Branche bewohnt deine persönliche «Zone Taleb» — inhaltlich hochkarätig, aber stets mit Bias-Filter zu genießen?"
         ]
       }
     }

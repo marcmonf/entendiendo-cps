@@ -100,7 +100,7 @@
     "coreCreditPost": ", compilado pela Comunidade CPS a partir das turras de Javier G. Recuenco.",
     "indexEyebrow": "El Turrero Post · 9 Constelações · 4 Níveis",
     "indexTitle": "Atlas de Complex Problem Solving",
-    "indexSubtitle": "Os 121 conceitos de Javier G. Recuenco explicados de forma simples, com prática, leitura a fundo das 263 turras e livros citados.",
+    "indexSubtitle": "Os 124 conceitos de Javier G. Recuenco explicados de forma simples, com prática, leitura a fundo das 263 turras e livros citados.",
     "indexCountBadge": "{visible} de {total} conceitos",
     "indexQuickStartTitle": "Começa aqui",
     "indexQuickStartSub": "Rota de 8 paragens",
@@ -325,7 +325,7 @@
     {
       "id": "welcome",
       "title": "Bem-vindo ao Observatório CPS",
-      "description": "Explora 121 conceitos de Complex Problem Solving organizados em 9 constelações e 4 níveis progressivos — de analogias simples à leitura aprofundada das 263 turras originais. Clica em qualquer constelação para abrir os seus ramos, ou no Sol central para veres os 4 Pilares e os 5 Atratores.",
+      "description": "Explora 124 conceitos de Complex Problem Solving organizados em 9 constelações e 4 níveis progressivos — de analogias simples à leitura aprofundada das 263 turras originais. Clica em qualquer constelação para abrir os seus ramos, ou no Sol central para veres os 4 Pilares e os 5 Atratores.",
       "tip": "Arrasta o fundo a qualquer momento para navegares livremente pelo céu."
     },
     {
@@ -360,7 +360,7 @@
       "id": "controls",
       "target": "controls",
       "title": "Zoom, enquadramento e expandir tudo",
-      "description": "Aproxima (+), afasta (−), centra a vista ou abre todas as 121 estrelas de uma só vez com um único clique.",
+      "description": "Aproxima (+), afasta (−), centra a vista ou abre todas as 124 estrelas de uma só vez com um único clique.",
       "tip": "Também podes fazer zoom com a roda do rato ou afastando e juntando dois dedos no telemóvel e no tablet."
     }
   ],
@@ -368,7 +368,7 @@
     {
       "id": "m-welcome",
       "title": "Bem-vindo ao Observatório CPS",
-      "description": "São 121 conceitos de Complex Problem Solving de Javier G. Recuenco em 9 constelações. Toca em qualquer cartão para abrir os 4 níveis: Simples, Prática, A fundo (263 turras) e Fontes.",
+      "description": "São 124 conceitos de Complex Problem Solving de Javier G. Recuenco em 9 constelações. Toca em qualquer cartão para abrir os 4 níveis: Simples, Prática, A fundo (263 turras) e Fontes.",
       "tip": "Começa pela rota «Começa aqui» ou desliza pelas constelações."
     },
     {
@@ -3467,52 +3467,57 @@
     },
     "matriz-de-compra-de-pescado": {
       "term": "Matriz de compra de peixe",
-      "short": "Heurística de higiene mental que recorda que não podes comprar todo o peixe a ninguém: podes aproveitar o que há de brilhante num autor num domínio sem engolir os seus disparates noutro.",
-      "analogy": "Ir à peixaria e comprar apenas a pescada fresca que o peixeiro domina, deixando no balcão o marisco duvidoso, em vez de levares a banca inteira ou boicotares a loja para sempre.",
-      "howToApply": "Separa cada ideia do prestígio ou da tribo de quem a emite: avalia que peças são aproveitáveis e quais são ideologia, ego ou terreno alheio à sua competência.",
-      "antiPattern": "Tornar-te um discípulo zelote que defende cada barbaridade do seu referente, ou cancelar toda a obra valiosa de alguém assim que diz uma tolice fora da sua especialidade.",
+      "short": "Heurística 2×2 de higiene mental que cruza conhecimento contextual com investimento emocional para decidir a quem comprar ideias — e quando passar ao lado — sem levar todo o peixe de ninguém.",
+      "analogy": "Ir à peixaria e comprar apenas a pescada fresca que o peixeiro domina, deixando na banca o marisco duvidoso, em vez de levar a banca inteira ou vetar o peixeiro para sempre.",
+      "howToApply": "Situa cada intervenção nos seus dois eixos contextuais e não transferíveis: quanto sabe realmente daquele tema concreto e quanta carga emocional carrega. Compra em «A topo com ele», filtra em «Cuidado – Vieses», confirma em «Verificar informação» e aplica «Ni puto caso» quando ambos os limiares falham.",
+      "antiPattern": "Tornar-te num discípulo zelote que defende cada disparate do seu referente, cancelar toda a obra valiosa de alguém por um deslize fora da sua área, ou cair no ruído da Zona NETAPADEH.",
       "paragraphs": [
-        "Recuenco criou esta expressão para aliviar cognitivamente «essa pontada que nos dá o cérebro quando lês algo de uma pessoa que respeitas num domínio a fumar um Davidoff noutro». Define-a como um Memento Mori contra o pensamento monocromático e o culto da personalidade: não ser keynesiano embora apliques duas máximas de Keynes, admirar Taleb, Snowden ou Mark Ritson sem te tornares zelote, ou rir das teses pompistas de Piketty enquanto elogias a sua banda desenhada. Ninguém é completamente idiota nem infalível; não precisas de comprar o porco inteiro se só queres costeletas."
+        "Recuenco criou esta expressão para aliviar cognitivamente «aquela pontada no cérebro quando lês alguém que respeitas num domínio a fumar um Davidoff noutro». Define-a como um Memento Mori contra o pensamento monocromático e o culto da personalidade: aplicar duas máximas de Keynes sem ser keynesiano, admirar Taleb, Snowden ou Mark Ritson sem virar zelote, ou rir das teses pompistas de Piketty enquanto se elogia a sua banda desenhada. Ninguém é totalmente idiota nem infalível.",
+        "Na sua formulação visual 2×2, Recuenco cruza dois eixos estritamente contextuais e não transferíveis: Conhecimento do que fala (vertical) e Investimento Emocional na área de conhecimento (horizontal). Isso desenha quatro quadrantes — «A topo com ele», «Cuidado – Vieses», «Cuidado – Verificar informação» e «Ni puto caso» — cortados pelo Limiar Palpiteiro (Umbral Cuñado) e pelo Limiar Fanático (Umbral Fanático), e três zonas emblemáticas: Zona Dave Snowden, Zona Taleb (em cima do Limiar Fanático) e a ampla Zona NETAPADEH."
       ],
       "origin": "Javier G. Recuenco",
       "aliases": [
         "não comprar todo o peixe a ninguém",
         "teoria do peixe",
         "fumar um Davidoff",
-        "não comprar o porco inteiro"
+        "não comprar o porco inteiro",
+        "Matriz Recuenco de Compra de Peixe",
+        "A tope con él",
+        "Ojito sesgos",
+        "Ojito verificar información"
       ],
       "domains": null,
       "deepDive": {
-        "thesis": "Ninguém é infalível nem completamente descartável: aprender a separar que ideias compras a alguém e quais deixas no balcão é um Memento Mori contra o pensamento monocromático e o fanatismo.",
+        "thesis": "Ninguém é infalível nem totalmente descartável: cruzar conhecimento contextual com investimento emocional permite separar que ideias compras a alguém, quais verificas, quais filtras por viés e quando aplicar «Ni puto caso».",
         "essay": [
-          "Poucas criações verbais condensam tão bem a higiene intelectual de Javier G. Recuenco como a matriz de compra de peixe. Ele próprio explica exatamente porque a cunhou: «para aliviar cognitivamente essa pontada que nos dá o cérebro quando lês algo de uma pessoa que respeitas num domínio a fumar um Davidoff noutro». Numa época dominada pelo cérebro binário — esse pensamento a preto e branco que empurra para venerar os teus em bloco e cancelar o inimigo por inteiro —, a regra é elementar e libertadora: não podes comprar todo o peixe a ninguém, tal como não precisas de comprar o porco inteiro se só queres costeletas.",
-          "O princípio desmonta tanto a idolatria do guru como o cancelamento tribal. Recuenco aplica duas máximas de Keynes sem se considerar keynesiano, e admira profundamente Nassim Taleb, Dave Snowden ou Mark Ritson sem jamais se tornar discípulo nem zelote deles quando passam dos limites. Esta disciplina convive de perto com o bothism e o chavesnogalismo: reconhecer que o brilho formal, o quociente intelectual e o viés ideológico operam em eixos independentes. Gente muito inteligente carregada de dogma ergue palácios de fumo lindíssimos, enquanto alguém de quem discordas frontalmente em economia pode oferecer-te uma obra-prima em narrativa gráfica ou estratégia.",
-          "Dentro do CPS, a matriz de compra de peixe atua como um duplo mecanismo de sobrevivência. Para fora, permite-te extrair matéria útil de qualquer disciplina, autor ou rival sem exigir pureza ideológica prévia — condição indispensável para a orquestração cognitiva —; para dentro, funciona como um Memento Mori que te lembra a tua própria falibilidade fora da tua área de domínio. Só tem uma fronteira clara, traçada por Recuenco ao falar de sensemaking: serve para conviver com opiniões contrárias e nuances, mas quando uma discussão colide com a identidade profunda e o relato vital do outro, convém travar e proteger o tempo e o fígado."
+          "Poucas criações verbais condensam tão bem a higiene intelectual de Javier G. Recuenco como a matriz de compra de peixe. Ele próprio explica por que a cunhou: «para aliviar cognitivamente aquela pontada no cérebro quando lês alguém que respeitas num âmbito a fumar um Davidoff noutro». Numa época dominada pelo cérebro binário que empurra para venerar os teus em bloco e cancelar o adversário inteiro, a regra liberta: não podes comprar todo o peixe a ninguém.",
+          "No seu esquema visual 2×2, Recuenco operacionaliza essa intuição sobre dois eixos estritamente contextuais e não transferíveis: Conhecimento do que fala (vertical) e Investimento Emocional na área (horizontal). O cruzamento traça quatro vereditos nítidos — «A topo com ele», «Cuidado – Vieses», «Verificar informação» e «Ni puto caso» — atravessados pelo Limiar Palpiteiro e pelo Limiar Fanático. Assim se percebe por que a Zona Dave Snowden vive no rigor com distância emocional, por que a Zona Taleb entrega ouro analítico em cima do Limiar Fanático e por que quase toda a opinologia de redes se amontoa na Zona NETAPADEH.",
+          "Dentro do CPS, a matriz funciona como duplo mecanismo de sobrevivência. Para fora, permite extrair matéria útil de qualquer disciplina ou rival sem exigir pureza ideológica — condição essencial da orquestração cognitiva. Para dentro, atua como Memento Mori da nossa própria falibilidade fora do nosso ofício. A fronteira é clara: quando um debate cruza o Limiar Fanático e choca com a identidade profunda do sensemaking do outro, convém travar e proteger o tempo e a sanidade."
         ],
         "keyInsights": [
-          "A matriz nasce para processar sem dissonância nem cinismo o choque de ver alguém brilhante na sua especialidade dizer disparates fora dela.",
-          "«Não podes comprar todo o peixe a ninguém» vacina contra dois extremos idênticos: o culto acrítico ao referente e o cancelamento total de uma fonte por uma discordância.",
-          "Competência técnica, talento narrativo e ideologia operam em eixos distintos: podes descartar as teses pompistas de um autor e aproveitar os seus contributos noutro plano.",
-          "É um Memento Mori bidirecional: recorda tanto os pontos cegos dos nossos mestres como os nossos próprios, mas sabe retirar-se quando o debate toca a identidade irredutível do sensemaking."
+          "Os dois eixos — conhecimento real e investimento emocional — são contextuais e não transferíveis: alguém brilhante num domínio pode cair abaixo do Limiar Palpiteiro no seguinte.",
+          "«Não podes comprar todo o peixe a ninguém» vacina contra dois extremos simétricos: o culto acrítico ao guru e o cancelamento tribal total.",
+          "A Zona Dave Snowden e a Zona Taleb demonstram que competência técnica e carga emocional viajam em eixos independentes.",
+          "A Zona NETAPADEH e o quadrante «Ni puto caso» concentram o grosso do ruído público: saber verificar, filtrar ou ignorar poupa energia cognitiva vital."
         ],
         "threadExamples": [
           {
-            "title": "Keynes, Taleb, Snowden e Mark Ritson: admirar sem virar zelote",
-            "detail": "Nos seus fios sobre ideologia e bothism, Recuenco explica que aplica máximas keynesianas sem ser keynesiano e admira Taleb, Snowden e Ritson — reconhecendo inclusive quando Ritson ou Taleb se excedem — sem lhes comprar o pacote inteiro, retomando a sua velha metáfora de que não é preciso comprar o porco todo para comer umas costeletas."
+            "title": "Zona Dave Snowden vs. Zona Taleb: admirar sem virar zelote",
+            "detail": "Nos seus fios sobre ideologia e bothism, Recuenco explica aplicar máximas keynesianas sem ser keynesiano e admirar Taleb, Snowden e Mark Ritson — colocando Snowden em «A topo com ele» e Taleb sobre o Limiar Fanático em «Cuidado – Vieses» — sem comprar o pacote inteiro a ninguém."
           },
           {
-            "title": "Piketty em banda desenhada, Alan Moore e Richard Rumelt nas aulas da Anderson",
-            "detail": "Ao explorar a banda desenhada como veículo do pompismo, Recuenco mostra a matriz em ação: ri-se das teses económicas de Thomas Piketty enquanto elogia a adaptação gráfica de «Capital e ideologia» como argumento à altura de Chris Claremont, admira a evolução de Alan Moore apesar da sua carga ideológica e cita o seu cunhado — aluno de Rumelt na Anderson — lembrando que o grande estratega era um professor insuportável."
+            "title": "Piketty em banda desenhada, Alan Moore e Richard Rumelt em Anderson",
+            "detail": "Ao explorar a banda desenhada como expressão do pompismo, Recuenco aplica a matriz: ri-se da economia de Piketty enquanto elogia o guião da BD de «Capital e Ideologia», admira o ofício de Alan Moore apesar da carga ideológica e lembra que Rumelt era um professor insuportável."
           }
         ],
         "quote": {
-          "text": "Construí a matriz de compra de peixe para aliviar cognitivamente essa pontada que nos dá o cérebro quando lês algo de uma pessoa que respeitas num domínio a fumar um Davidoff noutro. É um Memento Mori.",
+          "text": "Construí a matriz de compra de peixe para aliviar cognitivamente aquela pontada no cérebro quando lês alguém que respeitas num domínio a fumar um Davidoff noutro. É um Memento Mori.",
           "sourceTitle": "A importância do sensemaking na tomada de decisões e na inteligência humana"
         },
         "reflectionQuestions": [
-          "A que autor, chefe ou referente estás hoje a comprar «todo o peixe» sem filtrar onde termina a sua verdadeira área de competência?",
-          "Que ideia útil e valiosa estás a descartar automaticamente só porque vem de alguém de quem discordas em política, estilo ou ideologia?",
-          "Em que terreno fora da tua especialidade corres tu próprio o risco de estar «a fumar um Davidoff» aproveitando a autoridade conquistada noutro domínio?"
+          "A que autor, chefe ou referente estás hoje a comprar «todo o peixe» sem o situar nos eixos de conhecimento contextual e investimento emocional?",
+          "Que ideia valiosa estás a descartar automaticamente só por vir de alguém em «Cuidado – Vieses» ou fora da tua tribo?",
+          "Em que conversa recente entraste na Zona NETAPADEH ou abaixo do Limiar Palpiteiro apoiando-te em autoridade ganha noutra área?"
         ]
       }
     },
@@ -6572,6 +6577,165 @@
           "Que parcela dos dados que a tua empresa recolhe hoje se traduz numa troca explícita de valor para o cliente e que parcela é mera extração opaca?",
           "Estás a confundir bombardear com mensagens aparentemente feitas à medida com merecer de facto a atenção de uma pessoa num contexto concreto?",
           "Ao integrares IA na relação com clientes, estás a desenhá-la para construir relevância recíproca ou apenas a escalar o mesmo spam que já os imunizou?"
+        ]
+      }
+    },
+    "ni-puto-caso": {
+      "term": "Ni puto caso",
+      "short": "Quadrante de descarte radical na Matriz de Compra de Peixe — baixo conhecimento e alto investimento emocional — e, no seu reverso irónico («puto caso no me hacéis ni»), o destino habitual dos diagnósticos precoces ignorados.",
+      "analogy": "Como discutir termodinâmica com alguém que grita ao balcão depois de ler dois títulos: entrar no debate só gasta energia e amplifica o ruído.",
+      "howToApply": "Quando detetares baixo conhecimento contextual somado a alta carga emocional, aplica higiene mental radical: não discutas, não verifiques, protege o teu tempo. E quando fores tu a diagnosticar, lembra-te que ter razão sem Fator X nem sensemaking acaba em «puto caso no me hacéis ni».",
+      "antiPattern": "Perder horas a tentar convencer com dados frios alguém abaixo do Limiar Palpiteiro e acima do Limiar Fanático, ou indignares-te por não seres ouvido sem teres construído a ponte cognitiva.",
+      "paragraphs": [
+        "Na Matriz Recuenco de Compra de Peixe, «Ni puto caso» (não ligar nenhuma) é o veredito operacional do quadrante inferior direito: o cruzamento letal entre baixo conhecimento contextual do tema e elevado investimento emocional. Aqui não vale verificar nem filtrar vieses, porque não há sinal a resgatar; a única resposta racional é passar ao lado.",
+        "A expressão tem ainda um eco icónico e irónico em El Turrero Post: o bordão «puto caso no me hacéis ni» («não me ligam nenhuma»). Recuenco usa-o sempre que revisita avisos estratégicos — como a decadência do marketing extrativo ou a fraude publicitária — ignorados durante anos até a realidade os confirmar, provando que ter razão sem Fator X, timing nem sensemaking raramente move um sistema."
+      ],
+      "origin": "Javier G. Recuenco (Matriz de Compra de Peixe / El Turrero Post)",
+      "aliases": [
+        "ni puto caso",
+        "puto caso no me hacéis ni",
+        "puto caso me hacéis ni",
+        "nem ligar nenhum",
+        "ignorar com critério"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "Perante baixo conhecimento contextual e alto investimento emocional, o debate não ensina nem corrige: aplicar «Ni puto caso» é higiene cognitiva, enquanto o seu reverso («puto caso no me hacéis ni») lembra que ter razão sem Fator X também não move nada.",
+        "essay": [
+          "No quadrante inferior direito da Matriz Recuenco de Compra de Peixe surge o veredito menos diplomático e mais libertador de todo o modelo: «Ni puto caso». Marca o cruzamento exato entre baixo domínio contextual (abaixo do Limiar Palpiteiro) e investimento emocional descontrolado (além do Limiar Fanático). Tentar refutar com dados frios alguém instalado ali não só é estéril como reforça a trincheira por dissonância cognitiva.",
+          "Mas em El Turrero Post a expressão vive também em espelho com um dos bordões mais reconhecíveis de Javier G. Recuenco: «puto caso no me hacéis ni». Repete-o com ironia resignada sempre que revisita diagnósticos escritos anos antes — sobre o colapso do marketing extrativo ou a fraude publicitária — que o setor ignorou até embater contra a realidade. Ao analisar a sobrevalorização de ter razão, resume o paradoxo: «saber como funciona o tema e conseguir que ninguém te ligue nenhuma».",
+          "Olhadas em conjunto, ambas as faces ensinam uma lição central do CPS. Como recetor, precisas do filtro implacável de «Ni puto caso» para não entregar a tua atenção ao ruído fanático; como solucionador que quer transformar uma organização, tens de assumir que acumular razão técnica sem trabalhar sensemaking, agência, ETA e Fator X te condena ao clube solitário do «eu bem avisei»."
+        ],
+        "keyInsights": [
+          "O quadrante «Ni puto caso» (baixo conhecimento + alta emoção) é o único onde nem sequer compensa verificar: sinal nulo com custo energético máximo.",
+          "Debater abaixo do Limiar Palpiteiro e acima do Limiar Fanático alimenta a narrativa do outro em vez de corrigir o seu modelo mental.",
+          "O bordão «puto caso no me hacéis ni» expõe a síndrome de Cassandra no CPS: diagnosticar com anos de avanço pouco vale se o sistema não estiver maduro para ouvir.",
+          "A verdadeira métrica do solucionador não é a dopamina fugaz de ter razão, mas a agência real para mover sistemas humanos complexos."
+        ],
+        "threadExamples": [
+          {
+            "title": "A decadência do marketing e o «puto caso no me hacéis ni»",
+            "detail": "No seu arco de 2025 sobre o afundamento do marketing tradicional e a fraude publicitária, Recuenco repassa décadas de avisos sobre compra de audiência barata e caixas negras adtech com o remate irónico: «haverá bastante puto caso no me hacéis ni»."
+          },
+          {
+            "title": "A sobrevalorização de ter razão face a resolver problemas",
+            "detail": "Ao analisar por que valorizamos tanto ter razão, Recuenco recorda um caso inicial de CPS em que um diagnóstico impecável entregue sem cuidar do Fator X nem do sensemaking do cliente gerou rejeição frontal e impacto zero."
+          }
+        ],
+        "quote": {
+          "text": "Haverá uma certa recapitulação de coisas que fui plasmando ao longo das últimas décadas — que não foram poucas — e haverá bastante «puto caso no me hacéis ni».",
+          "sourceTitle": "O marketing afunda-se: a indústria perde o rumo e precisa de renovação"
+        },
+        "reflectionQuestions": [
+          "Em que discussão de trabalho ou nas redes estás a gastar energia esta semana com alguém instalado em «Ni puto caso»?",
+          "Já entregaste um diagnóstico brilhante que acabou em «puto caso no me hacéis ni» por ignorares o Fator X e o timing?",
+          "O que precisas de mudar na entrega ou nos incentivos para passar de «ter razão sozinho» a ter agência real?"
+        ]
+      }
+    },
+    "zona-netapadeh": {
+      "term": "Zona NETAPADEH",
+      "short": "Grande faixa centro-inferior de risco na Matriz de Compra de Peixe onde se concentra a maior parte do ruído opinativo: conhecimento insuficiente ou a meias misturado com carga emocional que cruza ambos os limiares.",
+      "analogy": "A banca de peixaria bem iluminada e com letreiro vistoso onde o peixe ainda não cheira a podre a dez metros, mas estraga o jantar assim que vai ao lume.",
+      "howToApply": "Desconfia sobretudo dos discursos intermédios que soam seguros e razoáveis sem ofício real naquele contexto; confirma se roçam o Limiar Palpiteiro ou são empurrados pelo Limiar Fanático antes de comprar uma única premissa.",
+      "antiPattern": "Supor que só precisas de te proteger dos fanáticos extremos e engolir inteiro o peixe da zona cinzenta só porque vem bem embrulhado, de fato corporativo ou com milhares de gostos.",
+      "paragraphs": [
+        "No mapa visual da Matriz Recuenco de Compra de Peixe, a Zona NETAPADEH surge como uma ampla região translúcida centro-inferior que apenas roça a base do conhecimento especialista, cobre o centro de «Verificar informação» e «Ni puto caso» e atravessa simultaneamente o Limiar Palpiteiro (Umbral Cuñado) e o Limiar Fanático (Umbral Fanático).",
+        "Ao contrário da Zona Dave Snowden (rigor elevado com distância emocional) ou da Zona Taleb (brilhantismo técnico que obriga a vigiar vieses sobre o Limiar Fanático), a Zona NETAPADEH é o habitat real da maioria das tertúlias, redes e comités corporativos: familiaridade superficial e carga emocional suficientes para parecer convincente e gerar más decisões."
+      ],
+      "origin": "Javier G. Recuenco (Matriz Recuenco de Compra de Peixe)",
+      "aliases": [
+        "NETAPADEH",
+        "Zona NETAPADEH",
+        "zona cinzenta do peixe",
+        "zona de ruído opinativo"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "O maior perigo informativo raramente vem do fanático óbvio, mas da Zona NETAPADEH: essa vasta faixa centro-inferior onde conhecimento a meias e carga emocional produzem opiniões verosímeis que envenenam decisões.",
+        "essay": [
+          "Olhando para a geometria da Matriz Recuenco de Compra de Peixe, a Zona NETAPADEH sobressai logo pelo tamanho e pela posição incómoda. Enquanto a Zona Dave Snowden e a Zona Taleb ocupam nichos precisos no topo do domínio especialista, a Zona NETAPADEH espalha-se pelo coração centro-inferior: roça a base dos quadrantes superiores, domina «Verificar informação» e «Ni puto caso» e corta tanto o Limiar Palpiteiro como o Limiar Fanático.",
+          "Essa localização explica por que é muito mais traiçoeira do que o disparate puro. Quem habita a Zona NETAPADEH nem sempre parece ignorante ou exaltado à primeira vista: domina o jargão do momento, cita manchetes recentes e fala com segurança contagiante em reuniões, podcasts ou fios virais. Ainda assim, o seu conhecimento contextual real é demasiado fino para sustentar as suas certezas, e o investimento emocional bloqueia a correção.",
+          "Para o praticante de CPS, identificar a Zona NETAPADEH é uma vacina direta contra o efeito Gell-Mann e o pompismo corporativo. Quase todas as decisões estratégicas medíocres nascem aqui: comités que confundem fluência verbal com compreensão sistémica e avançam para «soluções de merda» apoiadas em consensos mornos e enviesados. Reconhecê-la obriga a exigir evidência de terreno e skin in the game."
+        ],
+        "keyInsights": [
+          "A Zona NETAPADEH ocupa o centro-inferior da matriz porque aí vive o grosso do ruído quotidiano: nem rigor de ofício nem neutralidade emocional.",
+          "Cruza em simultâneo o Limiar Palpiteiro e o Limiar Fanático, misturando retórica plausível com ângulos mortos profundos.",
+          "É mais perigosa do que o extremismo caricatural porque a sua embalagem verbal passa os filtros superficiais das organizações.",
+          "Sair dela exige humildade contextual: confirmar se conheces mesmo o terreno ou se apenas repetes narrativa emocional."
+        ],
+        "threadExamples": [
+          {
+            "title": "O contraste visual face à Zona Dave Snowden e à Zona Taleb",
+            "detail": "No diagrama da Matriz Recuenco, a Zona NETAPADEH fica deliberadamente abaixo de Snowden e Taleb: mesmo com os vieses do Limiar Fanático, um mestre na sua área gera sinal, ao passo que a faixa centro-inferior acumula convicção sem ofício."
+          },
+          {
+            "title": "Modas corporativas, pompismo e consenso de tertúlia",
+            "detail": "Quando executivos ou divulgadores abraçam uma moda tecnológica sem experiência de campo mas com forte carga identitária, produzem discursos de Zona NETAPADEH que o efeito Gell-Mann torna perigosamente persuasivos."
+          }
+        ],
+        "quote": {
+          "text": "Ninguém é totalmente idiota nem totalmente infalível; o perigo está em não distinguir quando alguém fala a partir do ofício e quando está a fumar um Davidoff fora do seu domínio.",
+          "sourceTitle": "Síntese da Matriz Recuenco de Compra de Peixe"
+        },
+        "reflectionQuestions": [
+          "Que fonte ou referente que segues regularmente soa convincente mas, olhado a frio, opera dentro da Zona NETAPADEH?",
+          "Em que debates do teu setor estás a confundir domínio do jargão da moda com conhecimento contextual real?",
+          "Que verificação de terreno podes exigir esta semana para detetar se uma recomendação corporativa vem da Zona NETAPADEH?"
+        ]
+      }
+    },
+    "umbral-cunado-y-fanatico": {
+      "term": "Limiar Palpiteiro e Limiar Fanático",
+      "short": "As duas linhas de corte da Matriz de Compra de Peixe: o patamar mínimo de conhecimento contextual (Umbral Cuñado) e o teto de investimento emocional onde a amígdala sequestra o juízo (Umbral Fanático).",
+      "analogy": "Dois controlos de qualidade na lota: se o peixe descer da temperatura mínima (Limiar Palpiteiro), estragou-se; se o vendedor se enfurecer quando o cheiras (Limiar Fanático), está a esconder algo.",
+      "howToApply": "Avalia sempre ambos os limiares em separado e tema a tema: alguém pode estar muito acima do Limiar Palpiteiro no seu ofício — como a Zona Taleb — e mesmo assim cruzar o Limiar Fanático nos seus dogmas, ou cair abaixo do Limiar Palpiteiro mal sai da especialidade.",
+      "antiPattern": "Acreditar que um QI elevado ou prestígio prévio protege alguém de cruzar o Limiar Fanático, ou assumir que a autoridade num domínio se transfere automaticamente para o seguinte.",
+      "paragraphs": [
+        "A força prática da Matriz Recuenco de Compra de Peixe está tanto nas duas fronteiras que a atravessam como nos seus quatro quadrantes: o Limiar Palpiteiro (Umbral Cuñado, horizontal sobre o eixo do conhecimento) e o Limiar Fanático (Umbral Fanático, vertical sobre o eixo emocional). Ambos carregam o mesmo aviso explícito: «Contextual e não transferível».",
+        "Esta separação explica por que Recuenco coloca a Zona Taleb no quadrante superior direito em cima do próprio Limiar Fanático: um conhecimento especialista altíssimo nunca imuniza contra o investimento emocional nem contra a reação amigdalina do zelote. Distinguir os dois limiares permite resgatar o ouro analítico sem engolir os excessos."
+      ],
+      "origin": "Javier G. Recuenco (Matriz Recuenco de Compra de Peixe)",
+      "aliases": [
+        "Umbral Cuñado",
+        "Umbral Fanático",
+        "Limiar Palpiteiro",
+        "Limiar Fanático",
+        "Zona Dave Snowden",
+        "Zona Taleb"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "A credibilidade nunca se mede em bloco pelo prestígio de alguém, mas verificando em cada tema concreto duas linhas independentes: se supera o Limiar Palpiteiro de conhecimento e se cruzou o Limiar Fanático de investimento emocional.",
+        "essay": [
+          "O verdadeiro salto analítico da Matriz Recuenco de Compra de Peixe face a um quadrante genérico está nas suas duas linhas de corte: o Limiar Palpiteiro (Umbral Cuñado), que traça o chão horizontal de conhecimento real, e o Limiar Fanático (Umbral Fanático), que ergue a fronteira vertical a partir da qual o investimento emocional assume o comando. Ambos os eixos avisam: «Contextual e não transferível».",
+          "O Limiar Palpiteiro desativa o viés de autoridade cruzada: podes ser prémio Nobel ou referência mundial na tua área e despenhar-te abaixo desta linha assim que opinas com rotundidade sobre um ofício que não dominas. O Limiar Fanático desmonta o mito de que a inteligência imuniza contra o dogma. Por isso Recuenco situa a Zona Taleb em cima do Limiar Fanático: altura intelectual enorme acima do Limiar Palpiteiro, mas carga emocional capaz de disparar reações de zelote.",
+          "Em contraste, a Zona Dave Snowden ilustra o ideal operativo do quadrante superior esquerdo («A topo com ele»): conhecimento profundo com contenção emocional suficiente para manter a análise aberta. Usar ambos os limiares como duplo scanner — primeiro nos outros e depois em nós próprios — permite aproveitar o melhor de cada pensador sem cair no culto ao guru nem no cancelamento tribal."
+        ],
+        "keyInsights": [
+          "Ambos os limiares são estritamente contextuais e não transferíveis: a tua posição na matriz muda sempre que muda o tema.",
+          "O Limiar Palpiteiro marca o piso mínimo de ofício real abaixo do qual a certeza verbal vira ruído perigoso.",
+          "O Limiar Fanático lembra que talento e QI não protegem da reação amigdalina quando a identidade entra em jogo.",
+          "Colocar a Zona Taleb sobre o Limiar Fanático sintetiza a regra de ouro: aproveitar o ouro técnico sem engolir a carga dogmática."
+        ],
+        "threadExamples": [
+          {
+            "title": "Zona Taleb sobre o Limiar Fanático e Zona Dave Snowden em «A topo»",
+            "detail": "Recuenco recorre a dois autores que admira para evidenciar a independência dos eixos: ambos superam folgadamente o Limiar Palpiteiro em complexidade e risco, mas diferem na distância ao Limiar Fanático."
+          },
+          {
+            "title": "O zelote ilustrado e a reação da amígdala",
+            "detail": "Nas suas turras sobre ideologia e Jonathan Haidt, Recuenco sublinha que o QI não salva ninguém: mal cruza o Limiar Fanático numa ideia posta num altar, a razão passa a advogada da tribo."
+          }
+        ],
+        "quote": {
+          "text": "Não sou keynesiano pela mesma razão pela qual não sou discípulo de Taleb nem zelote de Snowden. Não podes comprar todo o peixe a ninguém.",
+          "sourceTitle": "Se está ideologizado, não tem de sofrer como eu e pode fazer unfollow tranquilamente"
+        },
+        "reflectionQuestions": [
+          "Em que tema concreto sentes hoje que cruzas o teu próprio Limiar Fanático e te custa ouvir contra-argumentos com calma?",
+          "Que figuras brilhantes estás a ouvir fora do seu domínio, onde falam abaixo do Limiar Palpiteiro?",
+          "Que referentes do teu setor habitam a tua «Zona Taleb» — excelentes no fundo, mas exigindo filtro constante ao viés emocional?"
         ]
       }
     }

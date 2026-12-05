@@ -1,5 +1,5 @@
-// Nivel 3 · Profundizando: síntesis editorial de los 121 conceptos
-// a partir del barrido completo de las 263 turras originales de El Turrero Post.
+// Nivel 3 · Profundizando: síntesis editorial de los 124 conceptos
+// a partir del barrido completo de las 263 turras originales de El Turrero Post y la Matriz de Compra de Pescado.
 
 export interface ThreadExample {
   title: string;
@@ -3982,22 +3982,22 @@ export const DEEP_DIVES: Record<string, ConceptDeepDive> = {
     ]
   },
   "matriz-de-compra-de-pescado": {
-    "thesis": "Nadie es infalible ni completamente descartable: aprender a separar qué ideas compras a alguien y cuáles dejas en el mostrador es un Memento Mori contra el pensamiento monocromo y el fanatismo.",
+    "thesis": "Nadie es infalible ni completamente descartable: cruzar el conocimiento contextual con la inversión emocional permite separar qué ideas compras a alguien, cuáles verificas, cuáles filtras por sesgo y cuándo aplicar «ni puto caso».",
     "essay": [
       "Pocas creaciones verbales condensan tan bien la higiene intelectual de Javier G. Recuenco como la matriz de compra de pescado. Él mismo explica exactamente por qué la acuñó: «para aliviar cognitivamente esa punzada que nos da el cerebro cuando lees algo de una persona que respetas en un ámbito fumándose un Davidoff en otro». En una época dominada por el cerebro binario —ese pensamiento en blanco y negro que empuja a venerar a los tuyos en bloque y cancelar al enemigo entero—, la regla es elemental y liberadora: no puedes comprarle todo el pescado a nadie, igual que no necesitas comprarte todo el cerdo si solo quieres chuletas.",
-      "El principio desmonta tanto la idolatría del gurú como la cancelación tribal. Recuenco aplica dos máximas de Keynes sin considerarse keynesiano, y admira profundamente a Nassim Taleb, Dave Snowden o Mark Ritson sin convertirse jamás en discípulo ni zelote suyo cuando se pasan de frenada. Esta disciplina convive estrechamente con el bothism y el chavesnogalismo: reconocer que la brillantez formal, el cociente intelectual y el sesgo ideológico operan en ejes independientes. Gente muy inteligente cargada de dogma levanta palacios de humo preciosos, mientras que alguien con quien discrepas frontalmente en economía puede regalarte una obra maestra en narrativa gráfica o estrategia.",
-      "Dentro del CPS, la matriz de compra de pescado actúa como un doble mecanismo de supervivencia. Hacia fuera, te permite extraer materia útil de cualquier disciplina, autor o rival sin exigir pureza ideológica previa —una condición indispensable para la orquestación cognitiva—; hacia dentro, funciona como un Memento Mori que te recuerda tu propia falibilidad fuera de tu área de dominio. Solo tiene una frontera clara, que Recuenco traza al hablar de sensemaking: funciona para convivir con opiniones contrarias y matices, pero cuando una discusión choca contra la identidad profunda y el relato vital del otro, conviene frenar y proteger el tiempo y el hígado."
+      "En su esquema visual 2×2, Recuenco operacionaliza esa intuición sobre dos ejes estrictamente contextuales y no trasladables: Conocimiento de lo que habla (vertical) e Inversión Emocional en el área de conocimiento (horizontal). El cruce dibuja cuatro veredictos nítidos —«A tope con él», «Ojito – Sesgos», «Ojito – Verificar información» y «Ni puto caso»—, atravesados por el Umbral Cuñado y el Umbral Fanático. Así se entiende por qué la Zona Dave Snowden vive en el rigor con distancia emocional, por qué la Zona Taleb ofrece oro analítico cabalgando justo el Umbral Fanático y por qué casi toda la opinología de redes se apelotona en la gran Zona NETAPADEH centro-inferior.",
+      "Dentro del CPS, la matriz de compra de pescado actúa como un doble mecanismo de supervivencia. Hacia fuera, te permite extraer materia útil de cualquier disciplina, autor o rival sin exigir pureza ideológica previa —una condición indispensable para la orquestación cognitiva—; hacia dentro, funciona como un Memento Mori que te recuerda tu propia falibilidad fuera de tu área de dominio. Solo tiene una frontera clara, que Recuenco traza al hablar de sensemaking: funciona para convivir con opiniones contrarias y matices, pero cuando una discusión cruza el Umbral Fanático y choca contra la identidad profunda del otro, conviene frenar y proteger el tiempo y el hígado."
     ],
     "keyInsights": [
-      "La matriz nace para procesar sin disonancia ni cinismo el choque de ver a alguien brillante en su especialidad diciendo disparates fuera de ella.",
+      "Los dos ejes —conocimiento real e inversión emocional— son siempre contextuales y no trasladables: alguien brillante en un terreno puede despeñarse bajo el Umbral Cuñado en el siguiente.",
       "«No puedes comprarle todo el pescado a nadie» vacuna contra dos extremos idénticos: el culto acrítico al referente y la cancelación total de una fuente por una discrepancia.",
-      "Competencia técnica, talento narrativo e ideología operan en ejes distintos: puedes descartar las tesis pompistas de un autor y aprovechar sus aportaciones en otro plano.",
-      "Es un Memento Mori bidireccional: recuerda tanto los puntos ciegos de nuestros maestros como los nuestros propios, pero sabe retirarse cuando el debate toca la identidad irreductible del sensemaking."
+      "La Zona Dave Snowden («A tope con él») y la Zona Taleb (cabalgando el Umbral Fanático) demuestran que competencia técnica y carga emocional viajan por ejes independientes.",
+      "La Zona NETAPADEH y el cuadrante «Ni puto caso» concentran el grueso del ruido público: saber cuándo verificar, filtrar o pasar de largo ahorra energía cognitiva vital."
     ],
     "threadExamples": [
       {
-        "title": "Keynes, Taleb, Snowden y Mark Ritson: admirar sin hacerse zelote",
-        "detail": "En sus hilos sobre ideología y bothism, Recuenco explica que aplica máximas keynesianas sin ser keynesiano y admira a Taleb, Snowden y Ritson —incluso reconociendo cuando Ritson o Taleb se pasan de frenada— sin comprarles el paquete entero, retomando su vieja metáfora de que no hace falta comprar todo el cerdo para comerse unas chuletas."
+        "title": "Zona Dave Snowden vs. Zona Taleb: admirar sin hacerse zelote",
+        "detail": "En sus hilos sobre ideología y bothism, Recuenco explica que aplica máximas keynesianas sin ser keynesiano y admira a Taleb, Snowden y Mark Ritson —ubicando a Snowden en «A tope con él» y a Taleb justo sobre el Umbral Fanático en «Ojito – Sesgos»— sin comprarle el paquete entero a nadie."
       },
       {
         "title": "Piketty en cómic, Alan Moore y Richard Rumelt en las aulas de Anderson",
@@ -4009,9 +4009,108 @@ export const DEEP_DIVES: Record<string, ConceptDeepDive> = {
       "sourceTitle": "La importancia del sensemaking en la toma de decisiones y la inteligencia humana"
     },
     "reflectionQuestions": [
-      "¿A qué autor, jefe o referente le estás comprando hoy «todo el pescado» sin filtrar cuándo ha salido de su área real de competencia?",
-      "¿Qué idea útil y valiosa estás descartando automáticamente solo porque procede de alguien con quien discrepas en política, estilo o ideología?",
-      "¿En qué terreno fuera de tu especialidad corres tú mismo el riesgo de estar «fumándote un Davidoff» aprovechando la autoridad ganada en otro ámbito?"
+      "¿A qué autor, jefe o referente le estás comprando hoy «todo el pescado» sin situarlo en los ejes de conocimiento contextual e inversión emocional?",
+      "¿Qué idea valiosa estás descartando automáticamente por venir de alguien situado en «Ojito – Sesgos» o fuera de tu tribu?",
+      "¿En qué conversación reciente te has colado tú mismo en la Zona NETAPADEH o bajo el Umbral Cuñado aprovechando autoridad ganada en otro ámbito?"
+    ]
+  },
+  "ni-puto-caso": {
+    "thesis": "Ante bajo conocimiento contextual y alta inversión emocional, el debate no instruye ni corrige: aplicar «ni puto caso» es un acto de higiene cognitiva, mientras su reverso («puto caso no me hacéis ni») recuerda que tener razón sin Factor X tampoco mueve nada.",
+    "essay": [
+      "En el cuadrante inferior derecho de la Matriz Recuenco de Compra de Pescado aparece el veredicto menos diplomático y más liberador de todo el esquema: «Ni puto caso». Ocupa el cruce exacto entre bajo conocimiento de lo que se habla —por debajo del Umbral Cuñado— y una altísima inversión emocional —más allá del Umbral Fanático—. Cuando alguien combina ignorancia del dominio con fervor identitario, intentar refutarlo con datos, fuentes o lógica formal no solo resulta estéril: suele reforzar su trinchera por pura disonancia cognitiva.",
+      "Pero en el universo de El Turrero Post la expresión vive también en espejo, con una de las coletillas más reconocibles de Javier G. Recuenco: «puto caso no me hacéis ni». La repite con sorna resignada cada vez que revisita diagnósticos escritos años atrás —sobre el colapso del marketing extractivo, el fraude publicitario o la fatiga de modelos digitales— que la industria ignoró alegremente hasta estrellarse contra la realidad. En su reflexión sobre la sobrevaloración de tener razón llega a resumir la paradoja con precisión quirúrgica: «saber cómo funciona el tema y lograr que nadie te haga ni puto caso».",
+      "Miradas juntas, ambas caras enseñan una lección central del Complex Problem Solving. Como receptor de información, necesitas el filtro despiadado de «Ni puto caso» para no regalar tu atención ni tu hígado al ruido fanático; como solucionador que pretende transformar una organización, debes asumir que acumular razón técnica sin trabajar el sensemaking, la agencia, el timing (ETA) y el Factor X te condena al club solitario del «ya os lo dije»."
+    ],
+    "keyInsights": [
+      "El cuadrante «Ni puto caso» (bajo conocimiento + alta carga emocional) es el único donde ni siquiera compensa verificar: la señal es nula y el coste energético altísimo.",
+      "Debatir con quien opera por debajo del Umbral Cuñado y por encima del Umbral Fanático alimenta su relato en lugar de cambiar su modelo mental.",
+      "La coletilla «puto caso no me hacéis ni» expone el síndrome de Casandra del CPS: diagnosticar con años de antelación sirve de poco si el sistema no está maduro para escucharlo.",
+      "La verdadera métrica del solucionador no es la satisfacción efímera de tener razón, sino la agencia real para mover sistemas humanos complejos."
+    ],
+    "threadExamples": [
+      {
+        "title": "La decadencia del marketing y el «puto caso no me hacéis ni»",
+        "detail": "En su arco de 2025 sobre el hundimiento del marketing tradicional y el fraude publicitario, Recuenco repasa décadas de advertencias previas sobre la compra de audiencia barata y la caja negra adtech con su diagnóstico irónico: «habrá bastante puto caso no me hacéis ni»."
+      },
+      {
+        "title": "La sobrevaloración de tener razón frente a resolver problemas",
+        "detail": "Al analizar por qué los humanos valoramos desproporcionadamente tener razón, Recuenco evoca sus inicios en CPS: un diagnóstico impecable entregado sin cuidar el Factor X ni el sensemaking del cliente terminó en rechazo frontal y cero impacto operativo."
+      }
+    ],
+    "quote": {
+      "text": "Habrá una cierta recapitulación de cosas que he ido plasmando a lo largo de las últimas décadas, que no han sido pocas, y habrá bastante «puto caso no me hacéis ni».",
+      "sourceTitle": "Marketing se hunde: la industria pierde rumbo y necesita renovación"
+    },
+    "reflectionQuestions": [
+      "¿En qué discusión de trabajo o redes estás invirtiendo energía esta semana frente a un interlocutor claramente instalado en el cuadrante «Ni puto caso»?",
+      "¿Has entregado alguna vez un diagnóstico brillante que terminó en «puto caso no me hacéis ni» por ignorar el Factor X y el momento emocional de quien decidía?",
+      "¿Qué necesitas cambiar en tu entrega o en tus incentivos para pasar de «tener razón en solitario» a tener agencia real?"
+    ]
+  },
+  "zona-netapadeh": {
+    "thesis": "El mayor peligro informativo no suele venir del fanático evidente, sino de la Zona NETAPADEH: esa amplia franja centro-inferior donde el conocimiento a medias y la carga emocional producen opiniones verosímiles que envenenan decisiones.",
+    "essay": [
+      "Si miras la geometría de la Matriz Recuenco de Compra de Pescado, la Zona NETAPADEH destaca de inmediato por su tamaño y su posición incómoda. Mientras la Zona Dave Snowden y la Zona Taleb ocupan nichos acotados en la parte superior del conocimiento experto, la Zona NETAPADEH se extiende como una mancha amplia sobre el corazón centro-inferior del mapa: roza apenas la base de los cuadrantes superiores, domina el centro de «Ojito – Verificar información» y «Ni puto caso», y atraviesa de lleno tanto el Umbral Cuñado como el Umbral Fanático.",
+      "Esa ubicación explica por qué resulta mucho más engañosa que el disparate puro. Quien habita la Zona NETAPADEH no siempre parece un ignorante absoluto ni un energúmeno vociferante: a menudo domina la jerga del momento, cita titulares recientes y habla con seguridad contagiosa en reuniones, podcasts o hilos virales. Sin embargo, su conocimiento contextual real es demasiado superficial para sostener sus conclusiones, y su inversión emocional —ego, pertenencia tribal, moda profesional— es lo bastante alta como para impedirle corregir cuando chocan con la realidad.",
+      "Para el practicante de CPS, identificar la Zona NETAPADEH es una vacuna directa contra el efecto Gell-Mann y el pompismo corporativo. En la práctica, casi todas las decisiones estratégicas mediocres nacen aquí: comités que confunden familiaridad verbal con comprensión sistémica y se lanzan a ejecutar «soluciones de mierda» respaldadas por consensos tibios y sesgados. Reconocer esta zona te obliga a exigir evidencia de terreno y skin in the game antes de comprar pescado por el simple aspecto del escaparate."
+    ],
+    "keyInsights": [
+      "La Zona NETAPADEH ocupa el área centro-inferior de la matriz porque ahí reside el grueso del ruido cotidiano: ni rigor experto ni neutralidad emocional.",
+      "Cruza a la vez el Umbral Cuñado y el Umbral Fanático, combinando argumentos aparentemente plausibles con puntos ciegos profundos.",
+      "Resulta más peligrosa que el extremo absurdo porque su envoltorio verbal pasa el filtro superficial de las organizaciones y las redes sociales.",
+      "Salir de ella exige humildad contextual: comprobar si de verdad conoces el terreno o solo repites narrativa cargada de emoción."
+    ],
+    "threadExamples": [
+      {
+        "title": "El contraste visual frente a la Zona Dave Snowden y la Zona Taleb",
+        "detail": "En el diagrama de la Matriz Recuenco, la Zona NETAPADEH queda deliberadamente por debajo de Snowden y Taleb: incluso con los sesgos propios del Umbral Fanático, un maestro en su dominio aporta señal; en la franja centro-inferior, en cambio, abunda la convicción sin oficio."
+      },
+      {
+        "title": "Modas corporativas, pompismo y consenso de tertulia",
+        "detail": "Cuando directivos o divulgadores adoptan una ola tecnológica o metodológica sin experiencia de campo pero con fuerte inversión identitaria, generan discursos de Zona NETAPADEH que el efecto Gell-Mann vuelve peligrosamente persuasivos para quien no domina el sector."
+      }
+    ],
+    "quote": {
+      "text": "Nadie es completamente idiota ni completamente infalible; el peligro está en no distinguir cuándo alguien habla desde el oficio y cuándo se está fumando un Davidoff fuera de su dominio.",
+      "sourceTitle": "Síntesis de la Matriz Recuenco de Compra de Pescado"
+    },
+    "reflectionQuestions": [
+      "¿Qué fuente o referente que sigues habitualmente suena muy convincente pero, mirado con frialdad, opera dentro de la Zona NETAPADEH?",
+      "¿En qué debates de tu sector estás confundiendo soltura con el vocabulario de moda con conocimiento contextual real?",
+      "¿Qué verificación de terreno podrías exigir esta semana para detectar si una recomendación corporativa viene de la Zona NETAPADEH?"
+    ]
+  },
+  "umbral-cunado-y-fanatico": {
+    "thesis": "La credibilidad no se mide en bloque por el prestigio de una persona, sino comprobando en cada tema concreto dos líneas de corte independientes: si supera el Umbral Cuñado de conocimiento y si ha cruzado el Umbral Fanático de inversión emocional.",
+    "essay": [
+      "El verdadero salto analítico de la Matriz Recuenco de Compra de Pescado frente a un simple cuadrante genérico está en sus dos líneas de corte: el Umbral Cuñado, que traza un suelo horizontal de conocimiento real sobre el tema concreto, y el Umbral Fanático, que levanta una frontera vertical a partir de la cual la inversión emocional toma el control. Ambos ejes llevan la misma advertencia explícita en el diagrama: «Contextual y no trasladable». Nadie tiene un carné vitalicio de sabio ni de imparcial.",
+      "El Umbral Cuñado desactiva el sesgo de autoridad cruzada: puedes ser premio Nobel en física o referencia mundial en finanzas y despeñarte estrepitosamente por debajo de esta línea en cuanto opinas con rotundidad sobre un oficio que no conoces. El Umbral Fanático, por su parte, desactiva el mito de que la inteligencia inmuniza contra el dogma. Por eso Recuenco sitúa la Zona Taleb en el cuadrante superior derecho cabalgando precisamente sobre el Umbral Fanático: enorme altura intelectual por encima del Umbral Cuñado, pero con una carga emocional capaz de disparar sesgos y reacciones de zelote cuando se tocan sus temas sagrados.",
+      "Frente a ello, la Zona Dave Snowden ilustra el ideal operativo del cuadrante superior izquierdo («A tope con él»): conocimiento profundo acompañado de contención emocional suficiente para mantener el análisis abierto. Usar ambos umbrales como doble escáner —primero hacia los demás y luego hacia uno mismo— permite rescatar lo mejor de cada pensador sin caer en el culto al gurú ni en la cancelación tribal."
+    ],
+    "keyInsights": [
+      "Ambos umbrales son estrictamente contextuales y no trasladables: tu posición en la matriz cambia cada vez que cambias de tema.",
+      "El Umbral Cuñado marca el suelo mínimo de oficio real por debajo del cual la seguridad verbal se convierte en ruido peligroso.",
+      "El Umbral Fanático recuerda que el talento y el cociente intelectual no protegen contra la reacción amigdalina cuando entra en juego la identidad.",
+      "Colocar la Zona Taleb sobre el Umbral Fanático enseña la regla de oro del pescado: aprovechar el oro técnico sin tragarse la carga dogmática."
+    ],
+    "threadExamples": [
+      {
+        "title": "Zona Taleb sobre el Umbral Fanático y Zona Dave Snowden en «A tope con él»",
+        "detail": "Recuenco utiliza a dos de sus autores más admirados para hacer visible la independencia de los dos ejes: ambos superan con holgura el Umbral Cuñado en complejidad y riesgo, pero difieren en cómo se aproximan al Umbral Fanático."
+      },
+      {
+        "title": "El zelote ilustrado y la reacción de amígdala",
+        "detail": "En sus turras sobre ideología y los trabajos de Jonathan Haidt, Recuenco subraya que da igual el cociente intelectual de una persona: en cuanto cruza el Umbral Fanático y siente amenazada una idea colocada en un altar, razona para justificar su tribu en lugar de buscar verdad."
+      }
+    ],
+    "quote": {
+      "text": "No soy keynesiano por la misma razón que no soy discípulo de Taleb o zelote de Snowden. No puedes comprarle todo el pescado a nadie.",
+      "sourceTitle": "Si usted está ideologizado, no tiene por qué sufrir como yo y puede hacerme unfollow tranquilamente"
+    },
+    "reflectionQuestions": [
+      "¿En qué tema concreto sientes hoy que cruzas tu propio Umbral Fanático y te cuesta escuchar contraargumentos sin activar la amígdala?",
+      "¿A qué figuras brillantes estás escuchando fuera de su dominio, donde en realidad hablan por debajo del Umbral Cuñado?",
+      "¿Qué referentes de tu sector habitan hoy tu «Zona Taleb» —excelentes en fondo, pero que exigen filtrar su sesgo emocional—?"
     ]
   }
 };

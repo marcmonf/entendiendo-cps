@@ -99,7 +99,7 @@
     "coreCreditPost": ", curated by the CPS Community from Javier G. Recuenco's weekly threads.",
     "indexEyebrow": "El Turrero Post · 9 Constellations · 4 Levels",
     "indexTitle": "Complex Problem Solving Atlas",
-    "indexSubtitle": "All 121 concepts from Javier G. Recuenco explained plainly, with practical playbooks, deep reads from 263 threads, and cited books.",
+    "indexSubtitle": "All 124 concepts from Javier G. Recuenco explained plainly, with practical playbooks, deep reads from 263 threads, and cited books.",
     "indexCountBadge": "{visible} of {total} concepts",
     "indexQuickStartTitle": "Start here",
     "indexQuickStartSub": "8-stop guided route",
@@ -325,7 +325,7 @@
     {
       "id": "welcome",
       "title": "Welcome to the CPS Observatory",
-      "description": "Explore 121 Complex Problem Solving concepts across 9 constellations and 4 progressive levels—from plain-language analogies to deep reads of 263 original threads. Click any constellation to unfold its branches, or the central Sun to see the 4 Pillars and 5 Attractors.",
+      "description": "Explore 124 Complex Problem Solving concepts across 9 constellations and 4 progressive levels—from plain-language analogies to deep reads of 263 original threads. Click any constellation to unfold its branches, or the central Sun to see the 4 Pillars and 5 Attractors.",
       "tip": "Drag the background anytime to pan freely across the sky."
     },
     {
@@ -360,7 +360,7 @@
       "id": "controls",
       "target": "controls",
       "title": "Zoom, Frame & Expand All",
-      "description": "Zoom in (+), zoom out (−), re-center the sky, or bloom all 121 stars at once in a single click.",
+      "description": "Zoom in (+), zoom out (−), re-center the sky, or bloom all 124 stars at once in a single click.",
       "tip": "You can also zoom with your scroll wheel or pinch with two fingers on mobile and tablet."
     }
   ],
@@ -368,7 +368,7 @@
     {
       "id": "m-welcome",
       "title": "Welcome to the CPS Observatory",
-      "description": "121 Complex Problem Solving concepts from Javier G. Recuenco organized in 9 constellations. Tap any card to unlock 4 levels: Plain, Practice, Deep Dive (263 threads), and Sources.",
+      "description": "124 Complex Problem Solving concepts from Javier G. Recuenco organized in 9 constellations. Tap any card to unlock 4 levels: Plain, Practice, Deep Dive (263 threads), and Sources.",
       "tip": "Start with the «Start here» route or swipe across constellations."
     },
     {
@@ -6524,52 +6524,216 @@
     },
     "matriz-de-compra-de-pescado": {
       "term": "Fish-Buying Matrix",
-      "short": "A mental-hygiene heuristic reminding you that you never buy all your fish from one person: take what is brilliant from someone in their domain without swallowing their nonsense in another.",
-      "analogy": "Going to a fishmonger and buying only the fresh hake they truly master while leaving questionable shellfish on the counter, instead of buying the whole stall or boycotting the shop forever.",
-      "howToApply": "Separate every idea from the prestige or tribe of its author: sort what is genuinely useful from what is ideology, ego, or wandering outside their true competence.",
-      "antiPattern": "Turning into a zealot disciple who defends every absurdity your hero utters—or canceling someone's entire body of work the second they spout nonsense outside their specialty.",
+      "short": "A 2×2 mental-hygiene heuristic crossing contextual knowledge with emotional investment to decide whose ideas to buy—and when to walk away—without swallowing anyone’s full catch.",
+      "analogy": "Going to the fishmonger and buying only the fresh hake they truly master while leaving dubious shellfish on the counter, rather than buying out the whole stall or banning the fishmonger forever.",
+      "howToApply": "Plot every statement on its two contextual, non-transferable axes: how much the speaker genuinely knows about that specific topic and how emotionally invested they are. Buy in «All in», filter in «Watch out – Biases», verify in «Watch out – Verify info», and apply «Ni puto caso» when both thresholds fail.",
+      "antiPattern": "Turning into a zealot who defends every blunder of your favorite thinker, canceling someone’s valuable body of work over an off-domain lapse, or getting pulled into the noise of the NETAPADEH Zone.",
       "paragraphs": [
-        "Recuenco coined this heuristic to «cognitively ease that stab in the brain when you read someone you respect in one field smoking a Davidoff in another.» He calls it a Memento Mori against monochrome thinking and personality cults: applying two Keynesian maxims without being a Keynesian, admiring Taleb, Snowden, or Mark Ritson without becoming a zealot, or laughing at Piketty's economic pompismo while praising his graphic novel. Nobody is completely idiotic or infallible—you don't need to buy the whole pig just to eat pork chops."
+        "Recuenco coined this heuristic to «cognitively ease that stab in the brain when you read someone you respect in one field smoking a Davidoff in another.» He calls it a Memento Mori against monochrome thinking and personality cults: applying two Keynesian maxims without being a Keynesian, admiring Taleb, Snowden, or Mark Ritson without becoming a zealot, or laughing at Piketty’s economic pompismo while praising his graphic novel. Nobody is completely idiotic or infallible—you don’t need to buy the whole pig just to eat pork chops.",
+        "In its 2×2 visual form, Recuenco crosses two strictly contextual, non-transferable axes: Knowledge of the subject (vertical) and Emotional investment in the domain (horizontal). This produces four quadrants—«All in with them», «Watch out – Biases», «Watch out – Verify info», and «Ni puto caso» (Ignore completely)—sliced by the Armchair Threshold (Umbral Cuñado) and the Fanatic Threshold (Umbral Fanático), plus three signature territories: the Dave Snowden Zone, the Taleb Zone (straddling the Fanatic Threshold), and the sprawling NETAPADEH Zone where everyday punditry clusters."
       ],
       "origin": "Javier G. Recuenco",
       "aliases": [
         "never buy all your fish from anyone",
         "fish theory",
         "smoking a Davidoff",
-        "don't buy the whole pig"
+        "not buying the whole pig",
+        "Recuenco Fish-Buying Matrix",
+        "A tope con él",
+        "Ojito sesgos",
+        "Ojito verificar información"
       ],
       "domains": null,
       "deepDive": {
-        "thesis": "Nobody is infallible and almost nobody is wholly worthless: deciding consciously which ideas you buy from someone and which you leave on the counter is a Memento Mori against monochrome fanaticism.",
+        "thesis": "Nobody is infallible or entirely disposable: crossing contextual mastery with emotional investment lets you separate which ideas to buy, which to verify, which to filter for bias, and when to apply «Ni puto caso».",
         "essay": [
-          "Few phrases capture Javier G. Recuenco's intellectual hygiene as sharply as the Fish-Buying Matrix. He states exactly why he built it: «to cognitively ease that stab in the brain when you read someone you respect in one field smoking a Davidoff in another.» In an age dominated by binary brains—black-and-white tribalism that pressures you to worship your camp wholesale and cancel opponents in toto—the rule is disarmingly practical: you cannot buy all your fish from anyone, just as you do not have to buy the whole pig when you only want pork chops.",
-          "The principle dismantles both guru idolatry and tribal cancellation. Recuenco lives by two Keynesian maxims without calling himself a Keynesian, and deeply admires Nassim Taleb, Dave Snowden, and Mark Ritson without ever signing up as a zealot when they overshoot the runway. Closely allied with bothism and chavesnogalismo, the matrix recognizes that formal brilliance, IQ, and ideological blindness travel on separate axes: fiercely smart dogmatists build gorgeous palaces of nonsense, while someone whose economics you reject outright can still hand you a masterclass in graphic storytelling or strategy.",
-          "Inside CPS, the Fish-Buying Matrix acts as a two-way survival mechanism. Outwardly, it lets you harvest usable tools from any craft, thinker, or rival without demanding ideological purity—essential fuel for cognitive orchestration. Inwardly, it works as a Memento Mori reminding you of your own blind spots outside your home turf. It has only one clear boundary, which Recuenco draws when discussing sensemaking: it lets you coexist fruitfully with opposing views, yet the moment a clash hits someone's core identity and life narrative, it is wiser to step back and protect your time and your liver."
+          "Few verbal inventions capture Javier G. Recuenco’s intellectual hygiene as sharply as the Fish-Buying Matrix. He explains exactly why he coined it: «to cognitively ease that stab in the brain when you read someone you respect in one field smoking a Davidoff in another.» In an age ruled by the binary brain—black-and-white thinking that idolizes allies wholesale and cancels adversaries outright—the rule is liberating: never buy all your fish from anyone, just as you never buy the whole pig when you only want pork chops.",
+          "In its 2×2 visual chart, Recuenco operationalizes this instinct across two strictly contextual, non-transferable axes: Knowledge of the subject (vertical) and Emotional investment in the domain (horizontal). Their intersection defines four crisp verdicts—«All in with them», «Watch out – Biases», «Watch out – Verify info», and «Ni puto caso»—cut by the Armchair Threshold (Umbral Cuñado) and the Fanatic Threshold (Umbral Fanático). This explains why the Dave Snowden Zone lives in rigorous detachment, why the Taleb Zone delivers analytical gold right atop the Fanatic Threshold, and why most social-media commentary piles up inside the lower-center NETAPADEH Zone.",
+          "Inside CPS, the matrix works as a two-way survival mechanism. Looking outward, it lets you extract useful craft from any discipline, thinker, or rival without demanding ideological purity—essential for cognitive orchestration. Looking inward, it serves as a Memento Mori reminding you of your own blind spots outside your craft. Its boundary is clear: it helps you live with disagreement and nuance, but once a debate crosses the Fanatic Threshold into someone’s core identity and sensemaking, step back and protect your time and sanity."
         ],
         "keyInsights": [
-          "The matrix was invented to absorb—without cynicism or cognitive whiplash—the shock of watching a respected mind talk utter nonsense outside their area of mastery.",
-          "«Never buy all your fish from anyone» inoculates against twin traps: uncritical disciple worship and total cancellation over a single disagreement.",
-          "Technical skill, storytelling craft, and ideological bias operate on independent axes: you can reject an author's pompista thesis while valuing their work on another plane.",
-          "It is a two-way Memento Mori: it exposes both our mentors' blind spots and our own, while knowing when to step away if a debate collides with identity-level sensemaking."
+          "Both axes—contextual knowledge and emotional investment—are strictly non-transferable: someone brilliant in one domain can plunge below the Armchair Threshold in the next.",
+          "«Never buy all your fish from anyone» vaccinates against two mirror extremes: uncritical guru worship and wholesale tribal cancellation.",
+          "The Dave Snowden Zone («All in») and Taleb Zone (straddling the Fanatic Threshold) prove that technical mastery and emotional bias travel on independent axes.",
+          "The NETAPADEH Zone and the «Ni puto caso» quadrant hold the bulk of public noise: knowing when to verify, filter, or walk away preserves vital cognitive energy."
         ],
         "threadExamples": [
           {
-            "title": "Keynes, Taleb, Snowden, and Mark Ritson: admiring without turning zealot",
-            "detail": "In his threads on ideology and bothism, Recuenco notes that he applies Keynesian principles without being Keynesian and respects Taleb, Snowden, and Ritson—openly calling out when Ritson or Taleb cross the line—without swallowing anyone's full bundle, echoing his older line about not buying the whole pig just for pork chops."
+            "title": "Dave Snowden Zone vs. Taleb Zone: admiring without turning zealot",
+            "detail": "In his threads on ideology and bothism, Recuenco notes that he applies Keynesian maxims without being Keynesian and deeply respects Taleb, Snowden, and Mark Ritson—placing Snowden in «All in» and Taleb right on the Fanatic Threshold in «Watch out – Biases»—without swallowing anyone’s full bundle."
           },
           {
-            "title": "Piketty in comics, Alan Moore, and Richard Rumelt in Anderson's classrooms",
-            "detail": "Exploring comics as a vehicle for pompismo, Recuenco puts the matrix to work live: laughing at Thomas Piketty's economic theses while hailing the comic adaptation of «Capital and Ideology» as scriptwriting worthy of Chris Claremont, admiring Alan Moore's evolving genius despite heavy ideology, and citing his brother-in-law—who had Rumelt at UCLA Anderson—noting the legendary strategist was an insufferable lecturer."
+            "title": "Piketty in comics, Alan Moore, and Richard Rumelt in the Anderson classroom",
+            "detail": "Exploring comics as a vehicle for pompismo, Recuenco puts the matrix to work: mocking Thomas Piketty’s economic theses while praising the comic adaptation of Capital and Ideology, admiring Alan Moore’s craft despite his ideology, and quoting his brother-in-law—Rumelt’s student at Anderson—on how insufferable the great strategist was as a lecturer."
           }
         ],
         "quote": {
-          "text": "I built the fish-buying matrix to cognitively ease that stab in the brain when you read something by someone you respect in one field smoking a Davidoff in another. It is a Memento Mori.",
+          "text": "I built the Fish-Buying Matrix to cognitively ease that stab in the brain when you read someone you respect in one field smoking a Davidoff in another. It is a Memento Mori.",
           "sourceTitle": "The importance of sensemaking in decision-making and human intelligence"
         },
         "reflectionQuestions": [
-          "Which author, leader, or mentor are you currently buying «all your fish» from without checking where their genuine expertise ends?",
-          "What genuinely useful idea are you dismissing out of hand simply because it comes from someone whose politics, tribe, or style rubs you the wrong way?",
-          "In which territory outside your true specialty are you yourself at risk of «smoking a Davidoff» while trading on authority earned elsewhere?"
+          "Which author, boss, or thinker are you buying «all the fish» from today without checking their contextual knowledge and emotional stake?",
+          "What valuable insight are you automatically dismissing simply because it comes from someone in «Watch out – Biases» or outside your tribe?",
+          "In what recent discussion did you slip into the NETAPADEH Zone or below the Armchair Threshold by leaning on authority earned in a different field?"
+        ]
+      }
+    },
+    "ni-puto-caso": {
+      "term": "Ni puto caso",
+      "short": "The radical-dismissal quadrant of the Fish-Buying Matrix—low knowledge paired with high emotional investment—and, in its ironic mirror («puto caso no me hacéis ni»), the usual fate of early CPS diagnoses ignored by an industry.",
+      "analogy": "Like debating thermodynamics with someone shouting at a bar after skimming two headlines: engaging only drains your battery and amplifies the noise.",
+      "howToApply": "When low contextual knowledge collides with high emotional heat, practice ruthless mental hygiene: do not debate, do not verify, protect your time. And when you are the one diagnosing, remember that being right without Factor X or sensemaking ends in «puto caso no me hacéis ni».",
+      "antiPattern": "Burning hours trying to persuade with cold data someone operating below the Armchair Threshold and past the Fanatic Threshold, or fuming at being ignored when you never built the cognitive bridge.",
+      "paragraphs": [
+        "In the Recuenco Fish-Buying Matrix, «Ni puto caso» (ignore completely) is the operational verdict of the bottom-right quadrant: the lethal intersection of shallow contextual knowledge and intense emotional investment. There is no signal worth verifying or filtering here—the only rational move to protect your focus and sanity is to walk past.",
+        "The phrase also carries an iconic, wry echo across El Turrero Post: Recuenco’s recurring catchphrase «puto caso no me hacéis ni» («zero damn attention do you pay me»). He uses it whenever revisiting strategic warnings—from the collapse of extractive adtech to advertising fraud—that industries ignored for years until reality caught up, proving that being technically right without Factor X, timing, or sensemaking rarely moves a human system."
+      ],
+      "origin": "Javier G. Recuenco (Fish-Buying Matrix / El Turrero Post)",
+      "aliases": [
+        "ni puto caso",
+        "puto caso no me hacéis ni",
+        "puto caso me hacéis ni",
+        "ignore completely quadrant",
+        "selective dismissal"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "When low contextual knowledge meets high emotional investment, debate neither teaches nor corrects: applying «Ni puto caso» is cognitive hygiene, while its ironic flip side («puto caso no me hacéis ni») reminds solvers that being right without Factor X moves nothing.",
+        "essay": [
+          "In the bottom-right quadrant of the Recuenco Fish-Buying Matrix sits the least diplomatic—and most liberating—verdict in the entire model: «Ni puto caso». It marks the exact collision between low contextual mastery (below the Armchair Threshold) and runaway emotional investment (past the Fanatic Threshold). When someone pairs domain ignorance with tribal fervor, trying to rebut them with data or logic is not merely fruitless; cognitive dissonance usually cements their trench even deeper.",
+          "Yet across El Turrero Post the expression also lives in reverse as one of Javier G. Recuenco’s signature catchphrases: «puto caso no me hacéis ni». He drops it with dry irony every time he revisits diagnoses written years earlier—on the decay of extractive digital marketing, ad fraud, or platform fatigue—that the market brushed aside until the crash arrived. In his reflection on how overrated «being right» is, he distills the paradox sharply: «knowing how the thing works and getting nobody to pay you any damn attention.»",
+          "Viewed together, both sides teach a foundational CPS lesson. As a consumer of ideas, you need the ruthless filter of «Ni puto caso» so fanatic noise never drains your focus; as a problem solver trying to change an organization, you must accept that accumulating analytical correctness without working on sensemaking, agency, ETA, and Factor X sentences you to the lonely club of «I told you so.»"
+        ],
+        "keyInsights": [
+          "The «Ni puto caso» quadrant (low knowledge + high emotion) is the one region where even verification is wasted: zero signal at maximum energy cost.",
+          "Debating someone below the Armchair Threshold and beyond the Fanatic Threshold feeds their narrative instead of updating their mental model.",
+          "The catchphrase «puto caso no me hacéis ni» exposes the Cassandra syndrome of CPS: diagnosing years ahead of the curve achieves little if the system is unready to hear it.",
+          "A solver’s true scorecard is not the fleeting dopamine of being right, but real agency to move complex human systems."
+        ],
+        "threadExamples": [
+          {
+            "title": "The decay of marketing and «puto caso no me hacéis ni»",
+            "detail": "In his 2025 arc on the collapse of traditional digital marketing and ad fraud, Recuenco recaps decades of ignored warnings about cheap-audience buying and adtech black boxes with his signature line: «there will be plenty of puto caso no me hacéis ni.»"
+          },
+          {
+            "title": "Overrating being right versus actually solving problems",
+            "detail": "Examining why humans obsess over being right, Recuenco recalls an early CPS engagement where an impeccable diagnosis delivered without respecting Factor X or the client’s sensemaking triggered outright rejection and zero operational change."
+          }
+        ],
+        "quote": {
+          "text": "There will be a recap of things I have been laying out over the last few decades—not a small list—and there will be plenty of «puto caso no me hacéis ni».",
+          "sourceTitle": "Marketing is sinking: an industry losing its compass and needing renewal"
+        },
+        "reflectionQuestions": [
+          "Which argument at work or online are you pouring energy into this week with someone planted squarely in «Ni puto caso»?",
+          "Have you ever delivered a spot-on diagnosis that ended in «puto caso no me hacéis ni» because you overlooked Factor X and timing?",
+          "What needs to change in your delivery or incentives to move from being right alone to exercising real agency?"
+        ]
+      }
+    },
+    "zona-netapadeh": {
+      "term": "NETAPADEH Zone",
+      "short": "The sprawling lower-center danger zone of the Fish-Buying Matrix where most public commentary clusters: half-baked contextual knowledge paired with emotional heat crossing both thresholds.",
+      "analogy": "The well-lit fishmonger stall with sleek signage where the fish doesn’t yet smell rotten from ten paces away, yet ruins dinner the moment it hits the pan.",
+      "howToApply": "Be extra skeptical of middle-ground takes that sound polished and confident without real field craft in that specific context; check whether they skirt the Armchair Threshold or are driven past the Fanatic Threshold before buying a single premise.",
+      "antiPattern": "Assuming you only need to dodge obvious extremists while swallowing gray-zone commentary whole just because it wears corporate jargon, polish, or viral likes.",
+      "paragraphs": [
+        "In the visual geometry of the Recuenco Fish-Buying Matrix, the NETAPADEH Zone appears as a wide translucent lower-center overlay that barely grazes the bottom edge of expert mastery, blankets the middle of «Watch out – Verify info» and «Ni puto caso», and slices across both the Armchair Threshold (Umbral Cuñado) and the Fanatic Threshold (Umbral Fanático).",
+        "Unlike the Dave Snowden Zone (high rigor with emotional distance) or even the Taleb Zone (deep craft requiring bias filtering along the Fanatic Threshold), the NETAPADEH Zone is the true habitat of most social-media punditry, panels, and corporate committees: voices lacking genuine contextual craft yet armed with enough surface fluency and emotional stake to sound persuasive and drive bad decisions."
+      ],
+      "origin": "Javier G. Recuenco (Recuenco Fish-Buying Matrix)",
+      "aliases": [
+        "NETAPADEH",
+        "Zona NETAPADEH",
+        "NETAPADEH Zone",
+        "gray noise zone"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "The greatest informational hazard rarely comes from obvious extremists, but from the NETAPADEH Zone: that broad lower-center belt where half-knowledge and emotional stake produce plausible-sounding takes that poison decisions.",
+        "essay": [
+          "Look closely at the geometry of the Recuenco Fish-Buying Matrix and the NETAPADEH Zone jumps out immediately for its size and unsettling reach. While the Dave Snowden Zone and the Taleb Zone occupy tight islands high in expert territory, the NETAPADEH Zone stretches across the lower-center heart of the chart: grazing the lower edge of the upper quadrants, dominating the core of «Watch out – Verify info» and «Ni puto caso», and cutting squarely through both the Armchair Threshold and the Fanatic Threshold.",
+          "That placement explains why it is far more treacherous than blatant absurdity. People operating in the NETAPADEH Zone rarely look clueless or unhinged at first glance: they often master current buzzwords, quote recent headlines, and speak with contagious confidence in boardrooms, podcasts, or viral threads. Yet their real contextual knowledge is too thin to support their certainty, and their emotional investment—ego, tribal belonging, professional fads—is high enough to block correction when reality pushes back.",
+          "For a CPS practitioner, spotting the NETAPADEH Zone is a direct vaccine against the Gell-Mann amnesia effect and corporate pompismo. In practice, most mediocre strategic choices are born right here: committees mistaking verbal fluency for systemic understanding and rushing into «shit solutions» backed by lukewarm, biased consensus. Recognizing the zone forces you to demand ground truth and skin in the game before buying fish based on storefront lighting."
+        ],
+        "keyInsights": [
+          "The NETAPADEH Zone sits in the lower-center heart of the matrix because everyday noise clusters there: neither true mastery nor emotional neutrality.",
+          "It simultaneously crosses the Armchair Threshold and the Fanatic Threshold, blending plausible surface rhetoric with deep blind spots.",
+          "It is more dangerous than cartoonish extremism because its polished phrasing passes superficial filters in organizations and social feeds.",
+          "Escaping it requires contextual humility: checking whether you truly know the terrain or are repeating emotionally charged narratives."
+        ],
+        "threadExamples": [
+          {
+            "title": "Visual contrast with the Dave Snowden Zone and the Taleb Zone",
+            "detail": "In Recuenco’s matrix diagram, the NETAPADEH Zone sits deliberately beneath Snowden and Taleb: even with Fanatic-Threshold biases, a master in-domain still yields high signal, whereas the lower-center zone is packed with conviction divorced from craft."
+          },
+          {
+            "title": "Corporate fads, pompismo, and pundit consensus",
+            "detail": "When executives or commentators champion a tech wave or methodology with zero field scars but heavy identity investment, they generate NETAPADEH-Zone discourse that the Gell-Mann effect makes deceptively persuasive to outsiders."
+          }
+        ],
+        "quote": {
+          "text": "Nobody is completely idiotic or completely infallible; the danger lies in failing to tell when someone speaks from craft and when they are smoking a Davidoff outside their domain.",
+          "sourceTitle": "Synthesis of the Recuenco Fish-Buying Matrix"
+        },
+        "reflectionQuestions": [
+          "Which source or commentator you follow regularly sounds sharp yet, looked at coldly, operates inside the NETAPADEH Zone?",
+          "In what debates in your industry are you mistaking fluency with buzzwords for genuine contextual knowledge?",
+          "What ground-truth check could you ask for this week to spot whether a corporate recommendation comes from the NETAPADEH Zone?"
+        ]
+      }
+    },
+    "umbral-cunado-y-fanatico": {
+      "term": "Armchair & Fanatic Thresholds",
+      "short": "The two cutoff lines structuring the Fish-Buying Matrix: the minimum floor of contextual knowledge (Umbral Cuñado) and the ceiling of emotional investment where the amygdala hijacks judgment (Umbral Fanático).",
+      "analogy": "Two quality checks before buying at the fish market: if the fish drops below safe cold storage (Armchair Threshold) it is spoiled; if the vendor explodes in anger when you inspect it (Fanatic Threshold), they are hiding something.",
+      "howToApply": "Assess both thresholds separately and topic by topic: someone can tower above the Armchair Threshold in their craft—like the Taleb Zone—yet still cross the Fanatic Threshold on sacred dogmas, or plunge below the Armchair Threshold the moment they speak outside their specialty.",
+      "antiPattern": "Believing high IQ or past prestige immunizes anyone from crossing the Fanatic Threshold, or assuming authority earned in one discipline transfers automatically to the next.",
+      "paragraphs": [
+        "The analytical bite of the Recuenco Fish-Buying Matrix comes not just from its four quadrants, but from the two cutoff lines slicing across them: the Armchair Threshold (Umbral Cuñado, horizontal on the knowledge axis) and the Fanatic Threshold (Umbral Fanático, vertical on the emotional-investment axis). Both axes carry the exact same explicit caveat: «Contextual and non-transferable.» Nobody holds a lifetime pass for wisdom or objectivity.",
+        "That separation explains why Recuenco places the Taleb Zone in the upper-right quadrant straddling the Fanatic Threshold itself: towering expertise well above the Armchair Threshold never immunizes against emotional investment or amygdala-driven zealotry. Distinguishing both thresholds lets you harvest analytical gold from passionate thinkers without swallowing their excesses, and tune out those who neither know nor listen."
+      ],
+      "origin": "Javier G. Recuenco (Recuenco Fish-Buying Matrix)",
+      "aliases": [
+        "Umbral Cuñado",
+        "Umbral Fanático",
+        "Armchair Threshold",
+        "Fanatic Threshold",
+        "Dave Snowden Zone",
+        "Taleb Zone"
+      ],
+      "domains": null,
+      "deepDive": {
+        "thesis": "Credibility is never measured wholesale by someone’s prestige, but by testing two independent cutoff lines on every specific topic: whether they clear the Armchair Threshold of contextual knowledge and whether they have crossed the Fanatic Threshold of emotional investment.",
+        "essay": [
+          "What turns the Recuenco Fish-Buying Matrix from a casual joke into a sharp decision filter are its two structural boundaries: the Armchair Threshold (Umbral Cuñado), marking the horizontal floor of real contextual mastery, and the Fanatic Threshold (Umbral Fanático), raising the vertical line past which emotional investment takes over. Both axes carry the same explicit warning on the diagram: «Contextual and non-transferable.» No one owns a permanent badge of competence or detachment.",
+          "The Armchair Threshold neutralizes cross-domain authority bias: you can be a Nobel laureate in physics or a legend in finance and plummet straight below this line the instant you pontificate about a craft you do not practice. The Fanatic Threshold, meanwhile, dismantles the myth that high intelligence protects against dogma. That is why Recuenco places the Taleb Zone high in the upper-right quadrant perched squarely on the Fanatic Threshold: immense altitude above the Armchair Threshold, paired with emotional charge fierce enough to trigger biases and zealot reactions when sacred theses are touched.",
+          "By contrast, the Dave Snowden Zone illustrates the operational ideal of the upper-left quadrant («All in with them»): deep craft paired with enough emotional restraint to keep inquiry open. Running both thresholds as a dual scanner—first on others, then honestly on yourself—lets you capture the best of every mind without falling into guru worship or tribal cancellation."
+        ],
+        "keyInsights": [
+          "Both thresholds are strictly contextual and non-transferable: your coordinates on the matrix shift every time the topic changes.",
+          "The Armchair Threshold marks the floor of real craft below which confident rhetoric turns into hazardous noise.",
+          "The Fanatic Threshold reminds us that brilliance and IQ offer zero immunity against amygdala-driven defense once identity is on the line.",
+          "Placing the Taleb Zone astride the Fanatic Threshold embodies the golden rule of fish-buying: take the technical gold and leave the dogmatic heat behind."
+        ],
+        "threadExamples": [
+          {
+            "title": "Taleb Zone on the Fanatic Threshold vs. Dave Snowden Zone in «All in»",
+            "detail": "Recuenco uses two thinkers he deeply admires to prove the independence of both axes: each easily clears the Armchair Threshold in complexity and risk, yet they differ sharply in how closely they ride the Fanatic Threshold."
+          },
+          {
+            "title": "The educated zealot and amygdala takeover",
+            "detail": "Drawing on Jonathan Haidt in his threads on ideology, Recuenco stresses that IQ makes no difference once someone crosses the Fanatic Threshold: the moment an altar-placed idea is questioned, reason becomes a defense attorney for the tribe."
+          }
+        ],
+        "quote": {
+          "text": "I am not a Keynesian for the same reason I am not a disciple of Taleb or a zealot of Snowden. You cannot buy all your fish from anyone.",
+          "sourceTitle": "If you are ideologized, you don’t need to suffer like me and can calmly unfollow"
+        },
+        "reflectionQuestions": [
+          "On which specific topic do you notice yourself crossing your own Fanatic Threshold today, struggling to hear counterarguments calmly?",
+          "Which brilliant figures are you listening to outside their craft, where they actually speak below the Armchair Threshold?",
+          "Who in your field inhabits your personal «Taleb Zone»—enormously valuable in substance, yet requiring constant filtering for emotional bias?"
         ]
       }
     }

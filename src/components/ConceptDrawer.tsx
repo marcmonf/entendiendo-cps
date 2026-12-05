@@ -25,6 +25,15 @@ import {
 } from 'lucide-react';
 import type { Concept, GuidedRoute } from '../data/atlasData';
 import { useI18n } from '../i18n/LanguageContext';
+import { FishMatrixDiagram } from './FishMatrixDiagram';
+import type { FishMatrixItemId } from '../i18n/fishMatrixStrings';
+
+const FISH_MATRIX_FOCUS: Record<string, FishMatrixItemId> = {
+  'matriz-de-compra-de-pescado': 'a-tope',
+  'ni-puto-caso': 'ni-puto-caso',
+  'zona-netapadeh': 'netapadeh',
+  'umbral-cunado-y-fanatico': 'umbral-fanatico',
+};
 
 type DepthTab = 'plain' | 'practice' | 'deep' | 'sources';
 
@@ -309,6 +318,14 @@ export const ConceptDrawer: React.FC<ConceptDrawerProps> = ({
                 {concept.analogy}
               </p>
             </div>
+
+            {FISH_MATRIX_FOCUS[concept.slug] && (
+              <FishMatrixDiagram
+                currentSlug={concept.slug}
+                initialFocus={FISH_MATRIX_FOCUS[concept.slug]}
+                onSelectConcept={onSelectConcept}
+              />
+            )}
 
             {concept.domains && concept.domains.length > 0 && (
               <div className="space-y-2.5">
